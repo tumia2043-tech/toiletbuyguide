@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://toiletbuyguide.com/sitemap.xml
