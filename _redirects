@@ -1,1 +1,2 @@
 /posts/* /:splat 301
+/categories/* /:splat 301

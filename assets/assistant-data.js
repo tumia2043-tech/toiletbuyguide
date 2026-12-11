@@ -4,7 +4,7 @@
 // The assistant must NEVER invent an answer: if no entry matches, it says the
 // information is not available on ToiletBuyGuide yet and suggests the closest
 // related article. URLs are site-root-relative; assets/assistant.js resolves
-// them for pages in subfolders (categories/).
+// them for pages in subfolders (samples/).
 // HOW TO UPDATE: when a new article is published, add it to `articles` and add
 // matching Q&A entries to `faqs`. Prices in answers were checked 11 Dec 2026
 // and can change — the assistant always says so.
@@ -335,8 +335,8 @@ window.TBG_ASSISTANT = {
     "author": { title: "Emma Rose — Author", url: "author.html" },
     "editorial-policy": { title: "Editorial Policy", url: "editorial-policy.html" },
     "contact": { title: "Contact", url: "contact.html" },
-    "buying-guides": { title: "Buying Guides", url: "categories/buying-guides.html" },
-    "bidet-seats": { title: "Bidet Seats", url: "categories/bidet-seats.html" }
+    "buying-guides": { title: "Buying Guides", url: "buying-guides.html" },
+    "bidet-seats": { title: "Bidet Seats", url: "bidet-seats.html" }
   },
   suggestedQuestions: [
     "How do I measure my toilet for a bidet?",
