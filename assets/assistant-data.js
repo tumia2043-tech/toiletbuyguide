@@ -121,6 +121,21 @@ window.TBG_ASSISTANT = {
       ]
     },
     {
+      id: "compact-toilet-low-water",
+      title: "Best Compact Toilet for Small Bathroom with Low Water Usage",
+      category: "Best Toilets",
+      url: "posts/best-compact-toilet-for-small-bathroom-with-low-water-usage.html",
+      excerpt: "Compare 10 compact toilets for small bathrooms that use 1.28 GPF or less, with verified prices, dimensions, rough-in and MaP flush scores.",
+      keywords: ["compact", "compact toilet", "small bathroom", "low water", "water usage", "1.28", "gpf", "rough-in", "round", "toto aquia", "niagara stealth", "cadet 3", "cimarron", "santa rosa", "gerber viper", "canest", "casta diva", "simple project", "map score"],
+      facts: [
+        "Best overall: TOTO Aquia IV MS446124CEMFGN, compact elongated, dual flush 0.9/1.28 GPF, $745.34 (price checked 11 December 2026).",
+        "Lowest water use: Niagara Stealth 77000WHAI1, 0.8 GPF single flush, $197 (price checked 11 December 2026).",
+        "Shortest projection: Simple Project HD-US-OT-6-02, 23.6 inches deep, dual flush 0.8/1.28 GPF, $222.67 (price checked 11 December 2026).",
+        "Best budget one-piece: Casta Diva CD-T003, 24.5 inches deep, dual flush 0.9/1.28 GPF, MaP 1000 g, $193.33 (price checked 11 December 2026).",
+        "All 10 picks use 1.28 GPF or less and need a standard 12-inch rough-in. Prices can change — check the retailer before buying."
+      ]
+    },
+    {
       id: "dispose-waste",
       title: "How to Dispose of Camping Toilet Waste Safely",
       category: "Buying Guides",
@@ -135,6 +150,16 @@ window.TBG_ASSISTANT = {
     }
   ],
   faqs: [
+    {
+      keywords: ["compact toilet", "best compact", "small bathroom toilet", "low water", "water usage", "1.28 gpf", "best toilet"],
+      answer: "Our guide compares 10 compact toilets for small bathrooms that use 1.28 GPF or less (prices checked 11 December 2026 — they can change). Best overall: TOTO Aquia IV, $745.34. Lowest water use: Niagara Stealth at 0.8 GPF, $197. Shortest projection: Simple Project, 23.6 inches deep, $222.67. Best budget one-piece: Casta Diva CD-T003, $193.33 with a MaP score of 1000 g. All 10 need a standard 12-inch rough-in.",
+      links: ["compact-toilet-low-water"]
+    },
+    {
+      keywords: ["rough-in", "rough in", "12 inch", "measure toilet", "how deep", "projection", "will it fit"],
+      answer: "Measure the rough-in first: from the finished wall to the centre of the drain flange. Almost every compact toilet in our guide needs a standard 12-inch rough-in. Then measure the projection from the wall to where the front of the bowl will sit, and check the door swing and the 15 inches of clear space needed from the centre of the bowl to each side wall. The shortest pick in our guide, the Simple Project, is 23.6 inches deep; the longest, the Niagara Stealth, is 28-7/8 inches deep.",
+      links: ["compact-toilet-low-water"]
+    },
     {
       keywords: ["size", "elongated", "choose", "fit", "which size", "what size"],
       answer: "Choose an elongated model and confirm three fit numbers against your toilet: bolt holes to the front of the bowl, bolt-hole spacing (many toilets are around 5.5 inches, but do not assume), and rear clearance. Electric seats also need space behind the bolt holes for the rear housing — compact one-piece and French-curve toilets can reject seats that fit a standard two-piece toilet. In a small bathroom, rear height, side-control width, cord position and tank clearance matter as much as overall length.",
