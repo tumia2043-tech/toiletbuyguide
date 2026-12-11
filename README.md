@@ -76,3 +76,5 @@ form can collect anyone)**
   That is expected: test on the live site after step 4.
 
 <!-- Redeploy trigger: 2026-12-11 10:43 Asia/Riyadh -->
+
+<!-- Redeploy trigger after Deploy command set to echo ok: 2026-12-11 11:31 Asia/Riyadh -->
