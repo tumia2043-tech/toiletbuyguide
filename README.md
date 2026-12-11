@@ -74,3 +74,5 @@ form can collect anyone)**
 - Locally (opening the HTML files without Cloudflare) the form cannot
   reach `/subscribe` — the Functions only run on the deployed site.
   That is expected: test on the live site after step 4.
+
+<!-- Redeploy trigger: 2026-12-11 10:43 Asia/Riyadh -->
