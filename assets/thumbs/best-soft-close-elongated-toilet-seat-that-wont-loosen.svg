@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" role="img" aria-label="Best Soft Close Elongated Toilet Seat That Wont Loosen">
+<rect width="800" height="500" fill="#0f6f6a"/>
+<circle cx="640" cy="110" r="120" fill="#14a39b" opacity="0.35"/>
+<circle cx="120" cy="420" r="90" fill="#14a39b" opacity="0.25"/>
+<rect x="60" y="60" width="300" height="56" rx="10" fill="#ffd166"/>
+<text x="210" y="96" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="bold" fill="#15324b" text-anchor="middle">Stay-Tite</text>
+<g fill="#ffffff">
+<rect x="300" y="330" width="220" height="34" rx="8"/>
+<rect x="330" y="240" width="160" height="96" rx="10"/>
+<ellipse cx="410" cy="250" rx="150" ry="46" fill="#e8f6f5"/>
+<ellipse cx="410" cy="250" rx="112" ry="28" fill="#0f6f6a"/>
+<rect x="380" y="180" width="60" height="40" rx="8" fill="#e8f6f5"/>
+</g>
+<text x="410" y="410" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="bold" fill="#ffffff" text-anchor="middle">Best Soft Close</text>
+<text x="410" y="452" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="bold" fill="#ffd166" text-anchor="middle">Elongated Toilet Seat</text>
+</svg>

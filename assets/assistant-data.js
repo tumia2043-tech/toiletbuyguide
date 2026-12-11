@@ -121,6 +121,22 @@ window.TBG_ASSISTANT = {
       ]
     },
     {
+      id: "soft-close-toilet-seat-wont-loosen",
+      title: "Best Soft Close Elongated Toilet Seat That Wont Loosen",
+      category: "Toilet Seats",
+      url: "posts/best-soft-close-elongated-toilet-seat-that-wont-loosen.html",
+      excerpt: "Compare 10 soft close elongated toilet seats that will not loosen, with Stay-Tite fastening, verified prices and fit notes.",
+      keywords: ["soft close", "toilet seat", "elongated", "wont loosen", "will not loosen", "stay-tite", "sta-tite", "loose toilet seat", "wobbly seat", "tighten toilet seat", "bemis affinity", "kohler cachet", "mayfair cassel", "nextstep2"],
+      facts: [
+        "Best overall: Bemis Affinity 1200E4 000, solid plastic elongated seat with Stay-Tite fastening and Whisper Close hinge, $66.33 (price checked 11 December 2026).",
+        "Best value: Mayfair Cassel 1847SLOW 000, enameled wood elongated seat with Stay-Tite and Whisper Close, $34.99 (price checked 11 December 2026).",
+        "Cheapest pick: Kohler Cachet ReadyLatch 4636-RL-0, $31.29, the only top-mount seat in the guide; it tightens from above the bowl (price checked 11 December 2026).",
+        "Stay-Tite nuts tighten from under the bowl and snap off at the correct torque, so the seat cannot be over-tightened or left loose.",
+        "Bemis does not sell replacement hinges on their own, so a broken slow-close hinge usually means replacing the whole seat.",
+        "Standard bolt spacing is about 5.5 inches center-to-center; elongated bowls need an elongated seat, about 18.5 inches long."
+      ]
+    },
+    {
       id: "compact-toilet-low-water",
       title: "Best Compact Toilet for Small Bathroom with Low Water Usage",
       category: "Best Toilets",
@@ -150,6 +166,16 @@ window.TBG_ASSISTANT = {
     }
   ],
   faqs: [
+    {
+      keywords: ["loose toilet seat", "toilet seat wont stay tight", "toilet seat keeps loosening", "wobbly toilet seat", "stay-tite", "sta-tite"],
+      answer: "Our guide compares 10 soft close elongated toilet seats that will not loosen (prices checked 11 December 2026 — they can change). Best overall: Bemis Affinity 1200E4 000, $66.33, with Stay-Tite nuts that tighten from under the bowl and snap off at the correct torque. Best value: Mayfair Cassel 1847SLOW 000, $34.99. Cheapest: Kohler Cachet ReadyLatch, $31.29, the only top-mount seat — it tightens from above the bowl.",
+      links: ["soft-close-toilet-seat-wont-loosen"]
+    },
+    {
+      keywords: ["how to tighten toilet seat", "tighten loose toilet seat", "toilet seat hinge broken", "replace toilet seat hinge"],
+      answer: "Reach under the bowl and turn the nuts clockwise until snug, tightening both sides evenly. Stay-Tite nuts snap off at the correct torque, so stop when they feel firmly snug — forcing them further can crack the seat. If the slow-close hinge itself breaks, you normally need a new seat: Bemis does not sell replacement hinges on their own.",
+      links: ["soft-close-toilet-seat-wont-loosen"]
+    },
     {
       keywords: ["compact toilet", "best compact", "small bathroom toilet", "low water", "water usage", "1.28 gpf", "best toilet"],
       answer: "Our guide compares 10 compact toilets for small bathrooms that use 1.28 GPF or less (prices checked 11 December 2026 — they can change). Best overall: TOTO Aquia IV, $745.34. Lowest water use: Niagara Stealth at 0.8 GPF, $197. Shortest projection: Simple Project, 23.6 inches deep, $222.67. Best budget one-piece: Casta Diva CD-T003, $193.33 with a MaP score of 1000 g. All 10 need a standard 12-inch rough-in.",
