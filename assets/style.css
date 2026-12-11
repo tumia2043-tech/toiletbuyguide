@@ -150,3 +150,18 @@ article table{margin:22px 0}
 .sidebar-list img{width:120px;height:80px}
 .sidebar-list a{font-size:15px;line-height:1.4}
 @media(max-width:640px){body{font-size:16px}h1{font-size:28px}article h2{font-size:23px}article p{font-size:16px}}
+
+/* --- Best-article model: pick badges, scores, winner box (Dec 2026) --- */
+.pick-badge{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.02em;text-transform:uppercase;color:#fff;background:#0f766e;border-radius:999px;padding:3px 10px;vertical-align:middle}
+.badge-best{background:#0f766e}
+.badge-editor{background:#0f2a43}
+.badge-value{background:#b45309}
+.badge-runner{background:#475569}
+.badge-top10{background:#e0f2f1;color:#0f2a43;border:1px solid #bfe3dd}
+.pick-score{display:inline-block;font-weight:800;font-size:14px;color:#0f2a43;margin-left:8px}
+.product-img{margin:16px 0}
+.product-img img{display:block;width:100%;height:auto;border-radius:12px}
+.winner-box{background:#eef7f7;border:2px solid #0f766e;border-radius:14px;padding:18px 20px;margin:28px 0}
+.winner-box p:first-child{font-size:17px}
+.winner-box ul{margin:10px 0}
+.winner-box li{margin-bottom:4px}
