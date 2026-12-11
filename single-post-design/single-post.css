@@ -1,0 +1,209 @@
+/* Single Post design — ToiletBuyGuide (extracted from assets/style.css, 2026-12-11)
+   Cookware-model design: body 17px, headings Georgia serif 700,
+   H1 36px, H2 30px, H3 24px, table 14px, product card title 23px.
+   Use with single-post-template.html in this folder. */
+h1{line-height:1.2}
+.meta{color:#5b6b61;font-size:14px}
+.topbar{background:#0b2e21;color:#dff3e8;text-align:center;padding:8px 16px;font-size:13px}
+.topbar{background:#081c2e;color:#d7f3ee}
+.author-box{display:flex;align-items:center;gap:18px}
+.author-box h1{margin:4px 0}
+article table{width:100%;border-collapse:collapse;margin:18px 0;font-size:15px}
+article th,article td{border:1px solid #d7e5ec;padding:9px 11px;text-align:left;vertical-align:top}
+article th{background:#eef7f7;color:#0f2a43}
+article a,main a{color:#087f73}
+.read-more{display:inline-block;background:#e0f2f1;color:#0f2a43;font-weight:700;font-size:14px;padding:8px 16px;border-radius:999px;border:1px solid #bfe3dd}
+.read-more:hover{background:#0f766e;color:#fff;border-color:#0f766e}
+.author-strip{display:flex;gap:18px;align-items:center;background:linear-gradient(135deg,#0f2a43,#123c5f);color:#fff;border-radius:16px;padding:24px;margin:32px 0}
+.author-strip h2{color:#fff;margin:0 0 6px}
+.author-strip p{color:#c7dbe8;margin:0 0 10px}
+.author-strip img{flex:none;border-radius:50%;background:#fff;padding:6px}
+.author-strip a{color:#2dd4bf;font-weight:700}
+.post-layout{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:28px;align-items:start}
+.post-sidebar{position:sticky;top:84px;display:flex;flex-direction:column;gap:16px}
+.sidebar-list{list-style:none;padding:0;margin:0}
+.sidebar-list li{display:flex;gap:12px;margin:12px 0;align-items:flex-start}
+.sidebar-list img{width:110px;height:72px;object-fit:cover;border-radius:8px;flex:none}
+.sidebar-list a{font-weight:600;font-size:14px;line-height:1.35;white-space:normal;overflow:visible}
+.share-box{display:flex;flex-wrap:wrap;gap:8px;align-items:center;background:#f4f8fa;border:1px solid #d7e5ec;border-radius:12px;padding:12px 14px;margin:22px 0}
+.share-box span{font-weight:700;margin-right:4px}
+.share-btn{display:inline-flex;align-items:center;justify-content:center;width:38px;height:38px;border-radius:50%;background:#0f2a43;color:#fff}
+.share-btn:hover{background:#0f766e;color:#fff}
+.share-btn svg{width:18px;height:18px;fill:#fff}
+.play-voice{display:flex;flex-wrap:wrap;gap:10px;align-items:center;background:#e0f2f1;border:1px solid #bfe3dd;border-radius:12px;padding:12px 16px;margin:18px 0}
+.play-voice .pv-btn{background:#0f766e;color:#fff;border:0;border-radius:999px;padding:9px 18px;font-weight:700;cursor:pointer;font-size:15px}
+.play-voice .pv-btn:hover{background:#0b5e57}
+.play-voice .pv-stop{background:#fff;color:#0f2a43;border:1px solid #b8cdd9}
+.play-voice .pv-label{font-weight:600;color:#0f2a43}
+.related-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
+.related-card{display:flex;flex-direction:column;background:#fff;border:1px solid #dde5de;border-radius:12px;overflow:hidden}
+.related-card>a:first-child{display:block}
+.related-card img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}
+.related-card .related-title{font-weight:600;font-size:14px;line-height:1.35;padding:12px 14px 0}
+.related-card .read-more{margin:10px 14px 14px;align-self:flex-start}
+.post-layout{grid-template-columns:minmax(0,1fr)}
+.post-sidebar{position:static}
+.author-strip{flex-direction:column;align-items:flex-start}
+h1{font-size:34px;line-height:1.25}
+article h2{font-size:26px;line-height:1.35;margin:36px 0 16px}
+article h3{font-size:21px;line-height:1.4;margin:28px 0 12px}
+article p{font-size:17px;line-height:1.8;margin:0 0 18px}
+article ul,article ol{margin:0 0 18px}
+article li{margin-bottom:8px;line-height:1.7}
+article table{margin:22px 0}
+/* Homepage latest-post cards: fixed 3-line description under thumbnail */
+.card h3{font-size:19px;line-height:1.4}
+/* Sidebar recent posts: bigger, easier to read */
+.sidebar-list li{gap:14px;margin:14px 0}
+.sidebar-list img{width:120px;height:80px}
+.sidebar-list a{font-size:15px;line-height:1.4}
+h1{font-size:28px}
+article h2{font-size:23px}
+article p{font-size:16px}
+/* --- Best-article model: pick badges, scores, winner box (Dec 2026) --- */
+.pick-badge{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.02em;text-transform:uppercase;color:#fff;background:#0f766e;border-radius:999px;padding:3px 10px;vertical-align:middle}
+.pick-score{display:inline-block;font-weight:800;font-size:14px;color:#0f2a43;margin-left:8px}
+.product-img{margin:16px 0}
+.product-img img{display:block;width:100%;height:auto;border-radius:12px}
+.winner-box{background:#eef7f7;border:2px solid #0f766e;border-radius:14px;padding:18px 20px;margin:28px 0}
+.winner-box p:first-child{font-size:17px}
+.winner-box ul{margin:10px 0}
+.winner-box li{margin-bottom:4px}
+/* --- Gold price button, cookware-article style (Dec 2026) --- */
+.btn-gold{display:inline-flex;align-items:center;justify-content:center;background:linear-gradient(180deg,#ffe17a 0%,#f7c600 100%);border:1px solid #e3b000;color:#111;height:38px;padding:0 18px;border-radius:999px;font-weight:800;font-size:12.5px;letter-spacing:.02em;box-shadow:0 4px 12px -2px rgba(227,176,0,.45),inset 0 1px 0 rgba(255,255,255,.6);white-space:nowrap;text-decoration:none;cursor:pointer}
+.btn-gold:hover{background:linear-gradient(180deg,#ffe98f 0%,#ffcf1a 100%);color:#111}
+.btn-gold:active{box-shadow:0 2px 6px -2px rgba(227,176,0,.45),inset 0 1px 0 rgba(255,255,255,.6)}
+/* Product thumbnail box, cookware style: 88x88 white box */
+.product-thumb-box{width:88px;height:88px;flex:none;background:#fff;border:1px solid #e2e8f0;border-radius:14px;box-shadow:0 2px 8px rgba(15,42,67,.08);display:flex;align-items:center;justify-content:center;overflow:hidden}
+.product-thumb-box img{width:100%;height:100%;object-fit:cover;display:block}
+/* --- Cookware-model design system (Dec 2026) --- */
+/* Comparison table wrapper */
+.tbg-comp-table{overflow-x:auto;border:1px solid #e2e8f0;border-radius:16px;box-shadow:0 1px 2px rgba(15,23,42,.04),0 12px 28px -14px rgba(15,23,42,.18);background:#fff;margin:22px 0}
+.tbg-comp-table table{width:100%;min-width:520px;border-collapse:separate;border-spacing:0;font-size:15px;margin:0}
+.tbg-comp-table th,.tbg-comp-table td{border-bottom:1px solid #e2e8f0;padding:14px 16px;text-align:left;vertical-align:middle}
+.tbg-comp-table thead th{background:#f8fafc;font-weight:800;color:#0f2a43}
+.tbg-comp-table tbody tr:last-child td{border-bottom:0}
+/* Small badge (table) */
+.tbg-badge{display:inline-block;padding:3px 10px;border-radius:999px;font-size:10.5px;font-weight:800;text-transform:uppercase;letter-spacing:.06em;border:1px solid transparent}
+.tbg-badge-best{background:#eef2ff;color:#3730a3;border-color:#c7d2fe}
+.tbg-badge-value{background:#ecfdf5;color:#065f46;border-color:#a7f3d0}
+.tbg-badge-runner{background:#f1f5f9;color:#334155;border-color:#cbd5e1}
+.tbg-badge-editor{background:#fdf2f8;color:#9d174d;border-color:#fbcfe8}
+.tbg-badge-top10{background:#f1f5f9;color:#334155;border-color:#cbd5e1}
+/* Big badge (product card) */
+.tbg-badge-big{display:inline-block;padding:7px 16px;border-radius:999px;font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.08em;color:#fff;box-shadow:0 4px 12px -2px rgba(15,23,42,.3)}
+.tbg-badge-big.tbg-badge-best{background:linear-gradient(135deg,#4318ff,#7c3aed)}
+.tbg-badge-big.tbg-badge-value{background:linear-gradient(135deg,#059669,#10b981)}
+.tbg-badge-big.tbg-badge-editor{background:linear-gradient(135deg,#db2777,#f472b6)}
+.tbg-badge-big.tbg-badge-runner{background:linear-gradient(135deg,#475569,#94a3b8)}
+.tbg-badge-big.tbg-badge-top10{background:linear-gradient(135deg,#475569,#94a3b8)}
+/* Score */
+.tbg-score{font-weight:800;font-size:14px;color:#0f2a43;white-space:nowrap}
+.tbg-score .tbg-star{color:#f59e0b}
+/* Product card */
+.tbg-product-card{background:#fff;border:1px solid #e2e8f0;border-top:4px solid #4318ff;border-radius:18px;padding:22px 28px 26px;margin:32px 0 36px;box-shadow:0 1px 2px rgba(15,23,42,.04),0 14px 32px -14px rgba(15,23,42,.18);color:#334155}
+.tbg-product-card.tbg-card-value{border-top-color:#059669}
+.tbg-product-card.tbg-card-editor{border-top-color:#db2777}
+.tbg-product-card.tbg-card-runner{border-top-color:#64748b}
+.tbg-product-card h2{margin-top:0}
+.tbg-product-card h3{font-size:17px;margin:22px 0 8px}
+/* Product image box */
+.tbg-product-img{background:radial-gradient(circle at 50% 40%,#fff 0%,#fff 45%,#eef2ff 100%);border:1px solid #eef2f7;border-radius:16px;padding:22px;text-align:center;margin:16px 0}
+.tbg-product-img img{display:block;width:100%;height:auto;border-radius:12px}
+/* Gold button (reusable) */
+.tbg-gold-btn{display:inline-flex;align-items:center;justify-content:center;background:linear-gradient(180deg,#ffe17a 0%,#f7c600 100%);border:1px solid #e3b000;color:#111;height:38px;padding:0 18px;border-radius:999px;font-weight:800;font-size:12.5px;letter-spacing:.02em;box-shadow:0 4px 12px -2px rgba(227,176,0,.45),inset 0 1px 0 rgba(255,255,255,.6);white-space:nowrap;text-decoration:none;cursor:pointer}
+.tbg-gold-btn:hover{background:linear-gradient(180deg,#ffe98f 0%,#ffcf1a 100%);color:#111}
+/* --- Cookware HTML analysis refinements (Dec 2026) --- */
+/* Table head: dark indigo gradient */
+.tbg-comp-table thead th{background:linear-gradient(135deg,#1e1b4b 0%,#312e81 55%,#4338ca 100%);color:#fff;font-size:11.5px;font-weight:800;text-transform:uppercase;letter-spacing:.08em;text-align:center}
+.tbg-comp-table thead th:nth-child(2){text-align:left}
+/* Score pill: amber gradient, right aligned */
+.tbg-score{display:inline-flex;align-items:center;gap:5px;background:linear-gradient(135deg,#fffbeb 0%,#fef3c7 100%);border:1px solid #fcd34d;color:#92400e;padding:4px 12px;border-radius:999px;font-size:12.5px;font-weight:800;line-height:1.3;letter-spacing:.01em;white-space:nowrap}
+.tbg-score .tbg-star{color:#f59e0b;font-size:13px;line-height:1}
+/* Best For box: green gradient + target icon */
+.tbg-bestfor{display:flex;align-items:flex-start;gap:12px;margin:0 0 18px;background:linear-gradient(135deg,#f0fdf4 0%,#ecfdf5 100%);border:1px solid #bbf7d0;border-radius:14px;padding:14px 16px}
+.tbg-bestfor-icon{flex:0 0 34px;width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,#16a34a,#22c55e);color:#fff;font-size:16px;display:inline-flex;align-items:center;justify-content:center;line-height:1;box-shadow:0 4px 10px -4px rgba(22,163,74,.6)}
+.tbg-bestfor p{margin:0}
+/* Pros/Cons two-column grid */
+.tbg-pros-cons{display:flex;gap:14px;flex-wrap:wrap;margin:0 0 18px;text-align:left}
+.tbg-pros-cons>div{flex:1 1 240px;min-width:0;border-radius:14px;padding:16px 18px 8px}
+.tbg-pros{background-color:#f0fdf4;border:1px solid #bbf7d0}
+.tbg-cons{background-color:#fef2f2;border:1px solid #fecaca}
+.tbg-pros-cons h3{margin:0 0 8px;font-size:15px}
+.tbg-pros-cons ul{margin:0 0 8px;padding-left:18px}
+.tbg-pros-cons li{margin-bottom:6px}
+/* Why We Recommend box */
+.tbg-why{display:flex;align-items:flex-start;gap:12px;margin:0 0 18px;background:linear-gradient(135deg,#fffbeb 0%,#fefce8 100%);border:1px solid #fde68a;border-radius:14px;padding:14px 16px}
+.tbg-why-icon{flex:0 0 34px;width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,#d97706,#f59e0b);color:#fff;font-size:16px;display:inline-flex;align-items:center;justify-content:center;line-height:1;box-shadow:0 4px 10px -4px rgba(217,119,6,.6)}
+.tbg-why p{margin:0}
+/* Product title inside card */
+.tbg-product-card h2.tbg-product-title{margin:0 0 10px;font-size:23px;font-weight:800;line-height:1.3;letter-spacing:-.01em}
+.tbg-product-card h2.tbg-product-title a{color:#0f172a;text-decoration:none}
+.tbg-card-head .tbg-badge-big{flex:0 0 auto}
+.tbg-card-head .tbg-score{flex:0 0 auto}
+/* --- Winner spotlight box (cookware same-to-same, Dec 2026) --- */
+.tbg-winner-box{background:linear-gradient(135deg,#fffbeb 0%,#fff 55%,#eef2ff 100%);border:2px solid #f59e0b;border-radius:20px;padding:28px 24px 24px;margin:42px 0 28px;position:relative;box-shadow:0 14px 34px -12px rgba(245,158,11,.28);color:#1e293b}
+.tbg-winner-pill-row{margin:-10px -12px 12px 0;text-align:right}
+.tbg-winner-pill{display:inline-flex;align-items:center;justify-content:center;gap:6px;background:linear-gradient(135deg,#d97706,#f59e0b);color:#fff;padding:7px 16px 6px;border-radius:999px;font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.08em;box-shadow:0 6px 14px -4px rgba(217,119,6,.53);line-height:1;white-space:nowrap}
+.tbg-winner-flex{display:flex;flex-wrap:wrap;gap:22px;align-items:center}
+.tbg-winner-img{flex:0 0 180px;max-width:100%;margin:0 auto;text-align:center}
+.tbg-winner-img a{display:flex;align-items:center;justify-content:center;width:180px;height:180px;background:#fff;border:1px solid #fde68a;border-radius:16px;padding:14px;box-sizing:border-box;box-shadow:0 6px 18px -6px rgba(217,119,6,.2);text-decoration:none}
+.tbg-winner-img img{max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain;display:block;margin:0;border:none;box-shadow:none}
+.tbg-winner-body{flex:1 1 260px;min-width:0;text-align:left}
+.tbg-winner-top{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:6px}
+.tbg-winner-label{font-size:11.5px;font-weight:800;text-transform:uppercase;letter-spacing:.08em;color:#b45309}
+.tbg-winner-body h3{margin:0 0 10px;font-size:22px;font-weight:800;line-height:1.3;color:#0f172a}
+.tbg-winner-body h3 a{color:#0f172a;text-decoration:none}
+.tbg-winner-body p{margin:0 0 12px;font-size:14.5px;line-height:1.6;color:#334155}
+.tbg-winner-checks{margin:0 0 16px;padding:0;list-style:none}
+.tbg-winner-checks li{display:flex;align-items:flex-start;gap:8px;margin:0 0 7px;padding:0;list-style:none;font-size:13.5px;color:#1e293b}
+.tbg-winner-checks .tbg-check{flex:0 0 18px;width:18px;height:18px;border-radius:50%;background:#dcfce7;color:#16a34a;font-size:10px;font-weight:800;display:inline-flex;align-items:center;justify-content:center;line-height:1;margin-top:1px}
+/* Product card head: badge top-right (cookware), score right-aligned below title */
+.tbg-card-head{display:block;text-align:right;margin:-10px -14px 12px 0}
+.tbg-card-score-row{text-align:right;margin:0 0 16px}
+/* --- Cookware-model font sizes (audit 2026-12-11, affordablekitchenguide.com) --- */
+/* Headings: Georgia serif, weight 700, line-height 1.18 (cookware model) */
+h1{font-size:36px;line-height:1.18;font-family:Georgia,"Times New Roman",Times,serif;font-weight:700}
+article h2{font-size:30px;line-height:1.18;font-family:Georgia,"Times New Roman",Times,serif;font-weight:700}
+article h3{font-size:24px;line-height:1.18;font-family:Georgia,"Times New Roman",Times,serif;font-weight:700}
+.tbg-product-card h2.tbg-product-title{font-family:Georgia,"Times New Roman",Times,serif}
+.tbg-winner-body h3{font-family:Georgia,"Times New Roman",Times,serif}
+/* Homepage cards: title 20px Georgia 700, excerpt 17px (cookware) */
+.card h3{font-size:20px;font-family:Georgia,"Times New Roman",Times,serif;font-weight:700}
+.sidebar-list a{font-size:17px}
+/* Comparison table: rank 12px/800, product-name link 15.5px/700 (cookware) */
+.tbg-comp-table td:first-child strong{font-size:12px;font-weight:800}
+.tbg-comp-table td:nth-child(2) a{font-size:15.5px;font-weight:700}
+/* Score pill: rating 11.5px, star 12px (cookware) */
+.tbg-score{font-size:11.5px}
+.tbg-score .tbg-star{font-size:12px}
+/* Product card: intro 15px, section headings 11.5px/800 uppercase, feature items 14px,
+   best-for text 14px/500, why text 14.5px, middle button 13.5px, bottom button 15px */
+.tbg-product-card>p{font-size:17px}
+.tbg-product-card h3{font-size:11.5px;font-weight:800;text-transform:uppercase;letter-spacing:.06em}
+.tbg-product-card ul li{font-size:16px}
+.tbg-bestfor p{font-size:16px;font-weight:500}
+.tbg-why p{font-size:16px}
+.tbg-product-img+p .tbg-gold-btn{font-size:13.5px}
+.tbg-why+p .tbg-gold-btn{font-size:15px}
+/* Winner box button 14px (cookware) */
+.tbg-winner-box .tbg-gold-btn{font-size:14px}
+/* --- Neat & clean product cards + related posts (Dec 2026, cookware model) --- */
+/* Key Features styled box: light blue-gray, icon square, like the model */
+.tbg-keyfeat{background:#f1f5f9;border:1px solid #e2e8f0;border-radius:14px;padding:16px 18px;margin:0 0 18px}
+.tbg-keyfeat h3{display:flex;align-items:center;gap:8px}
+.tbg-keyfeat h3::before{content:"✦";flex:0 0 26px;width:26px;height:26px;border-radius:8px;background:#4338ca;color:#fff;font-size:13px;display:inline-flex;align-items:center;justify-content:center;line-height:1}
+.tbg-keyfeat ul{margin:0 0 4px;padding-left:18px}
+.tbg-keyfeat li{margin-bottom:6px;font-size:16px}
+.tbg-keyfeat li::marker{color:#4338ca}
+/* Spec line under card intro: compact, muted, 14px */
+.tbg-spec-line{font-size:15px;color:#475569;line-height:1.6}
+.tbg-price{font-size:18px;font-weight:700;color:#0f172a;margin:0 0 10px}
+.tbg-price-note{font-size:14px;font-weight:500;color:#475569}
+.tbg-table-price{font-size:16px;font-weight:800;color:#0f172a}
+.tbg-disclosure{font-size:15px;color:#475569;background:#fff8e6;border:1px solid #f0dfae;padding:12px 14px;border-radius:12px}
+/* Related posts like the cookware model: title 24px Georgia 700, meta 13px */
+.related-grid{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.related-card .related-title{font-size:24px;font-family:Georgia,"Times New Roman",Times,serif;font-weight:700;line-height:1.3;padding:14px 16px 0;color:#0f172a}
+.related-meta{display:block;font-size:13px;color:#5b6b61;padding:8px 16px 0;letter-spacing:.02em}
+.related-card .read-more{margin:12px 16px 16px}

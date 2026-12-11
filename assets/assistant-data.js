@@ -6,7 +6,7 @@
 // related article. URLs are site-root-relative; assets/assistant.js resolves
 // them for pages in subfolders (samples/).
 // HOW TO UPDATE: when a new article is published, add it to `articles` and add
-// matching Q&A entries to `faqs`. Prices in answers were checked 11 Dec 2026
+// matching Q&A entries to `faqs`. Prices in answers were checked 12 Dec 2026
 // and can change — the assistant always says so.
 window.TBG_ASSISTANT = {
   siteName: "ToiletBuyGuide",
@@ -17,21 +17,21 @@ window.TBG_ASSISTANT = {
       title: "Best Slim Elongated Bidet Seat for Small Bathrooms Under $300",
       category: "Bidet Seats",
       url: "best-slim-elongated-bidet-seat-for-small-bathrooms-under-300.html",
-      excerpt: "Compare 10 slim elongated bidet seats under $300 for small bathrooms, with fit notes, pros, cons and installation needs.",
-      keywords: ["slim", "elongated", "bidet", "small bathroom", "under 300", "low profile", "thin", "alpha gx wave", "bemis renew", "brondell ecoseat", "bio bidet", "kohler purewash", "anzzi minnow", "american standard aquawash"],
+      excerpt: "Compare 8 slim elongated bidet seats under $300 for small bathrooms, with fit notes, pros, cons and installation needs.",
+      keywords: ["slim", "elongated", "bidet", "small bathroom", "under 300", "low profile", "thin", "alpha gx wave", "brondell ecoseat", "bio bidet", "bio bidet bb-550", "bio bidet bb-300", "kohler purewash", "kohler puretide", "american standard aquawash", "child lock"],
       facts: [
         "Best electric feature set under $300: Alpha GX Wave Elongated — $289 sale / $299 list, hybrid heating, dryer, LED night light.",
-        "Best value electric with dryer: Bemis Renew Elongated — $199, heated seat, warm-air dryer, night light, dual nozzle.",
+        "Best value electric: Bio Bidet Bliss BB-550 Elongated — $219, warm water wash, heated seat, warm-air dryer, night light.",
         "Best no-outlet slim seat: Brondell EcoSeat S101 Elongated — $89.99, thin profile, dual nozzles, adjustable pressure.",
         "Slimmest budget picks: Bio Bidet Slim Zero Elongated — $79, under 3 in tall; Bio Bidet BB-300 Elongated — $79, 2.7 in tall.",
-        "Other picks in the guide: Bio Bidet Bliss BB-550 ($219, heated seat), Kohler PureWash M300 ($124.99), American Standard AquaWash Slim ($149.99), Kohler Puretide K-5724 ($154), ANZZI Minnow ($104.99).",
-        "Prices were checked 11 December 2026 and can change — always check the retailer before buying.",
+        "Other picks in the guide: Bio Bidet Bliss BB-550 ($219, heated seat), Brondell EcoSeat S101 ($89.99), Bio Bidet Slim Zero ($79), Bio Bidet BB-300 ($79, Child Lock), Kohler PureWash M300 ($124.99), American Standard AquaWash Slim ($149.99), Kohler Puretide K-5724 ($154).",
+        "Prices were checked 12 December 2026 and can change — always check the Amazon page before buying.",
         "Electric models need a GFCI outlet and a water connection; non-electric models need only the water line and usually wash with ambient-temperature water."
       ]
     },
     {
       id: "choose-bidet-size",
-      title: "How to Choose Bidet Seat Size for an Elongated Toilet",
+      title: "How to Choose Bidet Seat Size for Elongated Toilet",
       category: "Buying Guides",
       url: "how-to-choose-bidet-seat-size-for-elongated-toilet.html",
       excerpt: "Choose the right elongated bidet seat size by bowl length, bolt spacing, rear clearance, width and controls.",
@@ -47,7 +47,7 @@ window.TBG_ASSISTANT = {
     },
     {
       id: "measure-elongated",
-      title: "How to Measure an Elongated Toilet Seat for Bidet Installation",
+      title: "How to Measure Elongated Toilet Seat for Bidet Installation",
       category: "Buying Guides",
       url: "how-to-measure-elongated-toilet-seat-for-bidet-installation.html",
       excerpt: "Step-by-step measurements for elongated bidet installation: bolt holes, bowl length, rear clearance, width, water and power.",
@@ -62,11 +62,11 @@ window.TBG_ASSISTANT = {
     },
     {
       id: "portable-camping-toilet",
-      title: "Best Portable Camping Toilet for Car Camping: How to Choose",
+      title: "Best Portable Camping Toilet for Car Camping",
       category: "Buying Guides",
       url: "best-portable-camping-toilet-for-car-camping.html",
-      excerpt: "A practical buying guide to folding, cassette, bucket and composting toilets for SUV and car camping.",
-      keywords: ["portable", "camping", "car camping", "folding", "cassette", "bucket", "composting", "suv", "types"],
+      excerpt: "Compare 8 portable camping toilets for car camping — Thetford, Dometic, Cleanwaste and Reliance — tank sizes, seat height, weight and flush type.",
+      keywords: ["portable", "camping", "car camping", "folding", "cassette", "bucket", "composting", "suv", "types", "thetford", "dometic", "porta potti", "cleanwaste", "reliance", "best"],
       facts: [
         "Four main types: folding toilets (fold flat, use waste bags, suit compact SUVs and weekend trips), cassette toilets (closest to a home toilet, with a flush and sealed holding tank), bucket toilets, and composting and separating toilets.",
         "Folding toilets are best when storage space matters most. Cassette toilets take more space and must be emptied at a suitable dump point or toilet."
@@ -86,11 +86,11 @@ window.TBG_ASSISTANT = {
     },
     {
       id: "privacy-tent",
-      title: "Best Privacy Tent for a Camping Toilet: Buying Guide",
+      title: "Best Privacy Tent for Camping Toilet",
       category: "Buying Guides",
       url: "best-privacy-tent-for-camping-toilet.html",
-      excerpt: "Size, height, ventilation, doors and setup tips for a private toilet or shower tent.",
-      keywords: ["privacy tent", "tent", "shower tent", "ventilation", "height", "setup", "camping"],
+      excerpt: "Compare 8 privacy tents for a camping toilet — WolfWise, Vidalido, PZT, Wakeman and KingCamp — height, footprint, fabric and setup.",
+      keywords: ["privacy tent", "tent", "shower tent", "ventilation", "height", "setup", "camping", "wolfwise", "vidalido", "kingcamp", "best"],
       facts: [
         "Choose enough floor space for the toilet and your feet, plus headroom to stand and change clothes.",
         "Mesh vents reduce condensation and odour. A large door makes night-time use easier, while a second room keeps clothes dry during showers."
@@ -98,7 +98,7 @@ window.TBG_ASSISTANT = {
     },
     {
       id: "car-camping-setup",
-      title: "Complete Car Camping Bathroom Setup for Beginners",
+      title: "Car Camping Bathroom Setup for Beginners",
       category: "Buying Guides",
       url: "car-camping-bathroom-setup-for-beginners.html",
       excerpt: "Build a simple, private and clean camp bathroom with a toilet, privacy tent and accessories.",
@@ -126,11 +126,11 @@ window.TBG_ASSISTANT = {
       category: "Toilet Seats",
       url: "best-soft-close-elongated-toilet-seat-that-wont-loosen.html",
       excerpt: "Compare 10 soft close elongated toilet seats that will not loosen, with Stay-Tite fastening, verified prices and fit notes.",
-      keywords: ["soft close", "toilet seat", "elongated", "wont loosen", "will not loosen", "stay-tite", "sta-tite", "loose toilet seat", "wobbly seat", "tighten toilet seat", "bemis affinity", "kohler cachet", "mayfair cassel", "nextstep2"],
+      keywords: ["soft close", "toilet seat", "elongated", "wont loosen", "will not loosen", "stay-tite", "sta-tite", "loose toilet seat", "wobbly seat", "tighten toilet seat", "bemis affinity", "bemis ashland", "bemis 7300slec", "kohler cachet", "mayfair cassel", "mayfair caswell", "nextstep2"],
       facts: [
-        "Best overall: Bemis Affinity 1200E4 000, solid plastic elongated seat with Stay-Tite fastening and Whisper Close hinge, $66.33 (price checked 11 December 2026).",
-        "Best value: Mayfair Cassel 1847SLOW 000, enameled wood elongated seat with Stay-Tite and Whisper Close, $34.99 (price checked 11 December 2026).",
-        "Cheapest pick: Kohler Cachet ReadyLatch 4636-RL-0, $31.29, the only top-mount seat in the guide; it tightens from above the bowl (price checked 11 December 2026).",
+        "Best overall: Bemis Affinity 1200E4 000, solid plastic elongated seat with Stay-Tite fastening and Whisper Close hinge, last seen $71.74 on Amazon and out of stock new at our last check (price checked 12 December 2026).",
+        "Best value: Mayfair Cassel 1847SLOW 000, enameled wood elongated seat with Stay-Tite and Whisper Close — Amazon showed no featured offers at our last check; other sellers list it around $35–$45 (price checked 12 December 2026).",
+        "Cheapest verified price: Bemis 7300SLEC 000, $28.00 (price checked 12 December 2026). The Kohler Cachet ReadyLatch 4636-RL-0, $33.99, is the only top-mount seat in the guide; it tightens from above the bowl.",
         "Stay-Tite nuts tighten from under the bowl and snap off at the correct torque, so the seat cannot be over-tightened or left loose.",
         "Bemis does not sell replacement hinges on their own, so a broken slow-close hinge usually means replacing the whole seat.",
         "Standard bolt spacing is about 5.5 inches center-to-center; elongated bowls need an elongated seat, about 18.5 inches long."
@@ -142,12 +142,12 @@ window.TBG_ASSISTANT = {
       category: "Best Toilets",
       url: "best-compact-toilet-for-small-bathroom-with-low-water-usage.html",
       excerpt: "Compare 10 compact toilets for small bathrooms that use 1.28 GPF or less, with verified prices, dimensions, rough-in and MaP flush scores.",
-      keywords: ["compact", "compact toilet", "small bathroom", "low water", "water usage", "1.28", "gpf", "rough-in", "round", "toto aquia", "niagara stealth", "cadet 3", "cimarron", "santa rosa", "gerber viper", "canest", "casta diva", "simple project", "map score"],
+      keywords: ["compact", "compact toilet", "small bathroom", "low water", "water usage", "1.28", "gpf", "rough-in", "round", "toto aquia", "toto drake", "deervalley", "cadet 3", "compact cadet 3", "cimarron", "santa rosa", "gerber viper", "casta diva", "map score"],
       facts: [
-        "Best overall: TOTO Aquia IV MS446124CEMFGN, compact elongated, dual flush 0.9/1.28 GPF, $745.34 (price checked 11 December 2026).",
-        "Lowest water use: Niagara Stealth 77000WHAI1, 0.8 GPF single flush, $197 (price checked 11 December 2026).",
-        "Shortest projection: Simple Project HD-US-OT-6-02, 23.6 inches deep, dual flush 0.8/1.28 GPF, $222.67 (price checked 11 December 2026).",
-        "Best budget one-piece: Casta Diva CD-T003, 24.5 inches deep, dual flush 0.9/1.28 GPF, MaP 1000 g, $193.33 (price checked 11 December 2026).",
+        "Best overall: TOTO Aquia IV MS446124CEMFGN, compact elongated, dual flush 0.9/1.28 GPF, $693.60 (price checked 12 December 2026).",
+        "Lowest water use: 0.9 GPF light flush on the two dual-flush models (TOTO Aquia IV and Casta Diva CD-T003). No 0.8 GPF model in this guide is sold on Amazon.",
+        "Shortest projection: DeerValley DV-1F52807, 23.5 inches deep, 1.28 GPF single flush, $258.00 (price checked 12 December 2026).",
+        "Best budget one-piece: Casta Diva CD-T003, 24.5 inches deep, dual flush 0.9/1.28 GPF, MaP 1000 g — Amazon showed no fixed price at our 12 December 2026 check.",
         "All 10 picks use 1.28 GPF or less and need a standard 12-inch rough-in. Prices can change — check the retailer before buying."
       ]
     },
@@ -168,7 +168,7 @@ window.TBG_ASSISTANT = {
   faqs: [
     {
       keywords: ["loose toilet seat", "toilet seat wont stay tight", "toilet seat keeps loosening", "wobbly toilet seat", "stay-tite", "sta-tite"],
-      answer: "Our guide compares 10 soft close elongated toilet seats that will not loosen (prices checked 11 December 2026 — they can change). Best overall: Bemis Affinity 1200E4 000, $66.33, with Stay-Tite nuts that tighten from under the bowl and snap off at the correct torque. Best value: Mayfair Cassel 1847SLOW 000, $34.99. Cheapest: Kohler Cachet ReadyLatch, $31.29, the only top-mount seat — it tightens from above the bowl.",
+      answer: "Our guide compares 10 soft close elongated toilet seats that will not loosen (prices checked 12 December 2026 — they can change). Best overall: Bemis Affinity 1200E4 000, last seen $71.74 on Amazon and out of stock new at our last check, with Stay-Tite nuts that tighten from under the bowl and snap off at the correct torque. Best value: Mayfair Cassel 1847SLOW 000 — Amazon showed no featured offers at our last check; other sellers list it around $35–$45. Cheapest verified price: Bemis 7300SLEC 000, $28.00. The Kohler Cachet ReadyLatch, $33.99, is the only top-mount seat — it tightens from above the bowl.",
       links: ["soft-close-toilet-seat-wont-loosen"]
     },
     {
@@ -178,12 +178,12 @@ window.TBG_ASSISTANT = {
     },
     {
       keywords: ["compact toilet", "best compact", "small bathroom toilet", "low water", "water usage", "1.28 gpf", "best toilet"],
-      answer: "Our guide compares 10 compact toilets for small bathrooms that use 1.28 GPF or less (prices checked 11 December 2026 — they can change). Best overall: TOTO Aquia IV, $745.34. Lowest water use: Niagara Stealth at 0.8 GPF, $197. Shortest projection: Simple Project, 23.6 inches deep, $222.67. Best budget one-piece: Casta Diva CD-T003, $193.33 with a MaP score of 1000 g. All 10 need a standard 12-inch rough-in.",
+      answer: "Our guide compares 10 compact toilets for small bathrooms that use 1.28 GPF or less (prices checked 12 December 2026 — they can change). Best overall: TOTO Aquia IV, $693.60. Lowest water use: the 0.9 GPF light flush on the two dual-flush models (Aquia IV and Casta Diva) — no 0.8 GPF pick in this guide is sold on Amazon anymore. Shortest projection: DeerValley DV-1F52807, 23.5 inches deep, $258.00. Best budget one-piece: Casta Diva CD-T003, MaP 1000 g — Amazon showed no fixed price at our last check. All 10 need a standard 12-inch rough-in.",
       links: ["compact-toilet-low-water"]
     },
     {
       keywords: ["rough-in", "rough in", "12 inch", "measure toilet", "how deep", "projection", "will it fit"],
-      answer: "Measure the rough-in first: from the finished wall to the centre of the drain flange. Almost every compact toilet in our guide needs a standard 12-inch rough-in. Then measure the projection from the wall to where the front of the bowl will sit, and check the door swing and the 15 inches of clear space needed from the centre of the bowl to each side wall. The shortest pick in our guide, the Simple Project, is 23.6 inches deep; the longest, the Niagara Stealth, is 28-7/8 inches deep.",
+      answer: "Measure the rough-in first: from the finished wall to the centre of the drain flange. Almost every compact toilet in our guide needs a standard 12-inch rough-in. Then measure the projection from the wall to where the front of the bowl will sit, and check the door swing and the 15 inches of clear space needed from the centre of the bowl to each side wall. The shortest pick in our guide, the DeerValley DV-1F52807, is 23.5 inches deep; the longest, the TOTO Entrada, is 28-5/8 inches deep.",
       links: ["compact-toilet-low-water"]
     },
     {
@@ -198,12 +198,12 @@ window.TBG_ASSISTANT = {
     },
     {
       keywords: ["best slim", "slim", "under 300", "under $300", "small bathroom", "best bidet"],
-      answer: "Our guide compares 10 slim elongated bidet seats under $300 (prices checked 11 December 2026 — they can change). Best electric feature set: Alpha GX Wave, $289 sale / $299 list. Best value electric with dryer: Bemis Renew, $199. Best no-outlet slim seat: Brondell EcoSeat S101, $89.99. Slimmest budget picks: Bio Bidet Slim Zero and BB-300, both $79. Rear height, side-control width, tank clearance and outlet position decide whether a seat feels compact or crowded.",
+      answer: "Our guide compares 8 slim elongated bidet seats under $300 (prices checked 12 December 2026 — they can change). Best electric feature set: Alpha GX Wave, $289 sale / $299 list. Best value electric: Bio Bidet Bliss BB-550, $219, with warm water, a heated seat and a dryer. Best no-outlet slim seat: Brondell EcoSeat S101, $89.99. Slimmest budget picks: Bio Bidet Slim Zero and BB-300, both $79. Rear height, side-control width, tank clearance and outlet position decide whether a seat feels compact or crowded.",
       links: ["slim-bidet-under-300", "choose-bidet-size"]
     },
     {
       keywords: ["electric", "non-electric", "non electric", "electric or", "gfci", "outlet", "power"],
-      answer: "Electric bidet seats offer warm water, a heated seat and dryer options, but need a GFCI-protected outlet within cord reach — do not use an extension cord as a permanent solution. Non-electric seats are slimmer and simpler, need only the water line, but usually wash with ambient-temperature water. If your bathroom has no outlet near the toilet, a non-electric seat like the Brondell EcoSeat S101 ($89.99) or Bio Bidet Slim Zero ($79) is the simpler choice. Prices were checked 11 December 2026 and can change.",
+      answer: "Electric bidet seats offer warm water, a heated seat and dryer options, but need a GFCI-protected outlet within cord reach — do not use an extension cord as a permanent solution. Non-electric seats are slimmer and simpler, need only the water line, but usually wash with ambient-temperature water. If your bathroom has no outlet near the toilet, a non-electric seat like the Brondell EcoSeat S101 ($89.99) or Bio Bidet Slim Zero ($79) is the simpler choice. Prices were checked 12 December 2026 and can change.",
       links: ["slim-bidet-under-300", "choose-bidet-size"]
     },
     {
@@ -223,17 +223,17 @@ window.TBG_ASSISTANT = {
     },
     {
       keywords: ["cheapest", "cheap", "budget", "lowest price", "under 100", "under $100"],
-      answer: "The cheapest slim elongated picks in our guide are the Bio Bidet Slim Zero and Bio Bidet BB-300, both $79 at check time (11 December 2026). Both are non-electric, so they need only a water line and wash with ambient-temperature water. The next step up is the Brondell EcoSeat S101 at $89.99. Prices can change — check the retailer before buying.",
+      answer: "The cheapest slim elongated picks in our guide are the Bio Bidet Slim Zero and Bio Bidet BB-300, both $79 at check time (12 December 2026). Both are non-electric, so they need only a water line and wash with ambient-temperature water. The next step up is the Brondell EcoSeat S101 at $89.99. Prices can change — check Amazon before buying.",
       links: ["slim-bidet-under-300"]
     },
     {
       keywords: ["heated seat", "warm water", "dryer", "heated"],
-      answer: "For a heated seat on a budget, the Bio Bidet Bliss BB-550 is $219 and the Bemis Renew is $199 with a warm-air dryer — both electric, low-profile, and under $300 at check time (11 December 2026). Both need a GFCI outlet and a water connection. The BB-550's wash water is ambient temperature per its listing.",
+      answer: "For a heated seat on a budget, the Bio Bidet Bliss BB-550 is $219 with a warm water wash, a heated seat and a warm-air dryer — electric, low-profile, and under $300 at check time (12 December 2026). It needs a GFCI outlet and a water connection. (The Bemis Renew, which our earlier version listed at $199, is not sold on Amazon, so it is no longer in the guide.)",
       links: ["slim-bidet-under-300"]
     },
     {
       keywords: ["no outlet", "without outlet", "no electricity", "no power"],
-      answer: "Without an outlet near the toilet, choose a non-electric bidet seat — it needs only the water line. Our best no-outlet slim pick is the Brondell EcoSeat S101 at $89.99 (thin profile, dual nozzles, adjustable pressure). The slimmest budget options are the Bio Bidet Slim Zero and BB-300 at $79. Prices were checked 11 December 2026 and can change.",
+      answer: "Without an outlet near the toilet, choose a non-electric bidet seat — it needs only the water line. Our best no-outlet slim pick is the Brondell EcoSeat S101 at $89.99 (thin profile, dual nozzles, adjustable pressure). The slimmest budget options are the Bio Bidet Slim Zero and BB-300 at $79. Prices were checked 12 December 2026 and can change.",
       links: ["slim-bidet-under-300", "choose-bidet-size"]
     },
     {
@@ -243,7 +243,7 @@ window.TBG_ASSISTANT = {
     },
     {
       keywords: ["affiliate", "commission", "earn", "amazon", "associates", "disclosure"],
-      answer: "ToiletBuyGuide may earn a commission when you buy through a link on this site, at no extra cost to you — and that commission never decides what we recommend. Important: right now no Amazon affiliate links are live on this site. We have no Amazon Associates tag, so the product links in our guides go to retailer and manufacturer pages and are not affiliate links.",
+      answer: "ToiletBuyGuide may earn a commission when you buy through a link on this site, at no extra cost to you — and that commission never decides what we recommend. The product links in our guides are Amazon affiliate links (Associates tag toiletbuyguide-20). Prices were checked 12 December 2026 and can change — always check the live Amazon price before you buy.",
       links: ["affiliate-disclosure"]
     },
     {
@@ -258,7 +258,7 @@ window.TBG_ASSISTANT = {
     },
     {
       keywords: ["categories", "what do you cover", "topics", "what guides"],
-      answer: "The site covers six categories: Best Toilets, Bidet Seats, Toilet Seats, Bathroom Accessories, Toilet Cleaners and Buying Guides. So far guides have been published in Bidet Seats and Buying Guides — the other categories open as soon as their first guide is published.",
+      answer: "The site covers six categories: Best Toilets, Bidet Seats, Toilet Seats, Bathroom Accessories, Toilet Cleaners and Buying Guides. So far guides have been published in Best Toilets, Bidet Seats, Toilet Seats and Buying Guides — Bathroom Accessories and Toilet Cleaners open as soon as their first guide is published.",
       links: ["buying-guides", "bidet-seats"]
     },
     {
@@ -298,7 +298,7 @@ window.TBG_ASSISTANT = {
     },
     {
       keywords: ["price", "prices", "cost", "accurate", "up to date"],
-      answer: "Prices in our guides were checked before publishing (the bidet guide's prices were checked 11 December 2026) and can change at any time. Always check the retailer page for the current price before buying.",
+      answer: "Prices in our guides were checked before publishing (the bidet guide's prices were checked 12 December 2026) and can change at any time. Always check the Amazon page for the current price before buying.",
       links: ["slim-bidet-under-300"]
     },
     {
@@ -313,7 +313,7 @@ window.TBG_ASSISTANT = {
     },
     {
       keywords: ["toilet seat", "toilet seats", "soft close", "raised seat"],
-      answer: "ToiletBuyGuide covers toilet seats — elongated and round seats, soft-close hinges, quick-release designs and raised seats — but no toilet-seat guide has been published yet. The closest published guides are the bidet-seat size and measurement guides, which cover bowl shape and bolt spacing for any seat.",
+      answer: "ToiletBuyGuide covers toilet seats — the Best Soft Close Elongated Toilet Seat That Wont Loosen guide compares 10 soft-close elongated seats that will not loosen, with Stay-Tite fastening. The bidet-seat size and measurement guides also cover bowl shape and bolt spacing for any seat.",
       links: ["choose-bidet-size", "measure-elongated"]
     },
     {
