@@ -97,6 +97,7 @@ a:hover{color:#0f766e}
 .tbg-assistant-btn:hover{background:#0f2a43}
 .tbg-assistant-btn-label{white-space:nowrap}
 .tbg-chat{position:absolute;right:0;bottom:72px;width:min(360px,calc(100vw - 40px));height:min(540px,72vh);display:flex;flex-direction:column;background:#fff;border:1px solid #b8cdd9;border-radius:16px;box-shadow:0 16px 48px rgba(15,42,67,.3);overflow:hidden;z-index:60}
+.tbg-chat[hidden]{display:none}
 .tbg-chat-header{display:flex;align-items:center;gap:10px;background:#0f2a43;color:#fff;padding:12px 14px}
 .tbg-chat-header strong{display:block;font-size:15px}
 .tbg-chat-header small{color:#c7dbe8;font-size:12px}
