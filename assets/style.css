@@ -96,7 +96,7 @@ a:hover{color:#0f766e}
 .tbg-assistant-btn{display:flex;align-items:center;gap:8px;background:#0f766e;color:#fff;border:0;border-radius:999px;padding:12px 18px 12px 12px;font-weight:800;font-size:15px;cursor:pointer;box-shadow:0 8px 24px rgba(15,42,67,.35)}
 .tbg-assistant-btn:hover{background:#0f2a43}
 .tbg-assistant-btn-label{white-space:nowrap}
-.tbg-chat{position:fixed;right:16px;bottom:92px;width:min(360px,calc(100vw - 32px));height:min(540px,72vh);display:flex;flex-direction:column;background:#fff;border:1px solid #b8cdd9;border-radius:16px;box-shadow:0 16px 48px rgba(15,42,67,.3);overflow:hidden;z-index:60}
+.tbg-chat{position:absolute;right:0;bottom:72px;width:min(360px,calc(100vw - 40px));height:min(540px,72vh);display:flex;flex-direction:column;background:#fff;border:1px solid #b8cdd9;border-radius:16px;box-shadow:0 16px 48px rgba(15,42,67,.3);overflow:hidden;z-index:60}
 .tbg-chat-header{display:flex;align-items:center;gap:10px;background:#0f2a43;color:#fff;padding:12px 14px}
 .tbg-chat-header strong{display:block;font-size:15px}
 .tbg-chat-header small{color:#c7dbe8;font-size:12px}
@@ -119,6 +119,10 @@ a:hover{color:#0f766e}
 .tbg-chat-form button{background:#0f766e;color:#fff;border:0;border-radius:50%;width:42px;height:42px;font-size:16px;cursor:pointer;flex:none}
 .tbg-chat-form button:hover{background:#0f2a43}
 @media(max-width:480px){.tbg-assistant-btn-label{display:none}.tbg-assistant-btn{padding:12px}.tbg-chat{bottom:84px}}
+@media(max-width:640px){.tbg-assistant{right:12px;bottom:12px}.tbg-chat{right:0;bottom:64px;width:min(360px,calc(100vw - 24px));height:min(520px,68vh);border-radius:14px}.tbg-chat-header{padding:10px 12px}.tbg-chat-header strong{font-size:14px}.tbg-chat-body{padding:12px}.tbg-msg{max-width:92%;font-size:13.5px}.tbg-chat-form input{font-size:16px}}
+.tbg-assistant.tbg-banner-visible{bottom:96px}
+.tbg-assistant.tbg-banner-visible .tbg-chat{bottom:64px}
+@media(max-width:640px){.tbg-assistant.tbg-banner-visible{bottom:88px}.tbg-assistant.tbg-banner-visible .tbg-chat{bottom:64px}}
 
 .hp-field{position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden;opacity:0}
 .tbg-assistant.tbg-banner-visible{bottom:96px}
