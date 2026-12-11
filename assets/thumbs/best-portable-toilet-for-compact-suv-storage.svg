@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" role="img" aria-label="Compact SUV Storage">
+<rect width="800" height="500" fill="#0f2a43"/>
+<circle cx="680" cy="80" r="150" fill="#ffffff" opacity="0.06"/>
+<circle cx="90" cy="420" r="120" fill="#ffffff" opacity="0.06"/>
+<path d="M150 320 L180 220 Q190 190 230 185 L300 175 Q340 130 420 130 L520 130 Q580 140 620 185 L660 200 Q690 210 690 250 L690 320 Z" fill="#ffffff"/><circle cx="250" cy="330" r="42" fill="#0f2a43" stroke="#14b8a6" stroke-width="10"/><circle cx="600" cy="330" r="42" fill="#0f2a43" stroke="#14b8a6" stroke-width="10"/><rect x="330" y="230" width="180" height="60" rx="10" fill="#f59e0b"/>
+<rect x="0" y="428" width="800" height="72" fill="#0f2a43" opacity="0.85"/>
+<text x="40" y="474" font-family="system-ui,Arial,sans-serif" font-size="30" font-weight="700" fill="#ffffff">Compact SUV Storage</text>
+</svg>

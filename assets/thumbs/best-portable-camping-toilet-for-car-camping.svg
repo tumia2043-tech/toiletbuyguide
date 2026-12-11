@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" role="img" aria-label="Portable Camping Toilet">
+<rect width="800" height="500" fill="#0f766e"/>
+<circle cx="680" cy="80" r="150" fill="#ffffff" opacity="0.06"/>
+<circle cx="90" cy="420" r="120" fill="#ffffff" opacity="0.06"/>
+<rect x="240" y="120" width="320" height="240" rx="24" fill="#ffffff"/><rect x="240" y="120" width="320" height="60" rx="24" fill="#14b8a6"/><ellipse cx="400" cy="330" rx="120" ry="26" fill="#e0f2f1"/><rect x="300" y="360" width="200" height="26" rx="13" fill="#0f2a43"/>
+<rect x="0" y="428" width="800" height="72" fill="#0f2a43" opacity="0.85"/>
+<text x="40" y="474" font-family="system-ui,Arial,sans-serif" font-size="30" font-weight="700" fill="#ffffff">Portable Camping Toilet</text>
+</svg>

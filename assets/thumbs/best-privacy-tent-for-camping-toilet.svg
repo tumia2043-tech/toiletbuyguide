@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" role="img" aria-label="Privacy Tent">
+<rect width="800" height="500" fill="#0f766e"/>
+<circle cx="680" cy="80" r="150" fill="#ffffff" opacity="0.06"/>
+<circle cx="90" cy="420" r="120" fill="#ffffff" opacity="0.06"/>
+<path d="M400 90 L650 400 L150 400 Z" fill="#ffffff"/><path d="M400 90 L400 400 L520 400 Z" fill="#e0f2f1"/><rect x="370" y="260" width="60" height="140" rx="8" fill="#0f2a43"/>
+<rect x="0" y="428" width="800" height="72" fill="#0f2a43" opacity="0.85"/>
+<text x="40" y="474" font-family="system-ui,Arial,sans-serif" font-size="30" font-weight="700" fill="#ffffff">Privacy Tent</text>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" role="img" aria-label="Safe Waste Disposal">
+<rect width="800" height="500" fill="#0f766e"/>
+<circle cx="680" cy="80" r="150" fill="#ffffff" opacity="0.06"/>
+<circle cx="90" cy="420" r="120" fill="#ffffff" opacity="0.06"/>
+<rect x="280" y="110" width="240" height="280" rx="20" fill="#ffffff"/><path d="M340 220 L380 260 L470 170" stroke="#14b8a6" stroke-width="26" fill="none" stroke-linecap="round" stroke-linejoin="round"/><rect x="300" y="110" width="200" height="34" rx="17" fill="#0f2a43"/>
+<rect x="0" y="428" width="800" height="72" fill="#0f2a43" opacity="0.85"/>
+<text x="40" y="474" font-family="system-ui,Arial,sans-serif" font-size="30" font-weight="700" fill="#ffffff">Safe Waste Disposal</text>
+</svg>

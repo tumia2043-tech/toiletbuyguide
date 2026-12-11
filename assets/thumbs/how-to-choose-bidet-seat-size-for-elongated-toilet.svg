@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" role="img" aria-label="Choose the Right Size">
+<rect width="800" height="500" fill="#0f2a43"/>
+<circle cx="680" cy="80" r="150" fill="#ffffff" opacity="0.06"/>
+<circle cx="90" cy="420" r="120" fill="#ffffff" opacity="0.06"/>
+<ellipse cx="400" cy="240" rx="260" ry="130" fill="#ffffff"/><ellipse cx="400" cy="240" rx="190" ry="88" fill="#e0f2f1"/><rect x="180" y="120" width="440" height="26" rx="13" fill="#f59e0b"/><text x="330" y="112" font-family="system-ui,Arial,sans-serif" font-size="28" font-weight="700" fill="#ffffff">18.5 in</text><circle cx="230" cy="240" r="14" fill="#14b8a6"/><circle cx="570" cy="240" r="14" fill="#14b8a6"/>
+<rect x="0" y="428" width="800" height="72" fill="#0f2a43" opacity="0.85"/>
+<text x="40" y="474" font-family="system-ui,Arial,sans-serif" font-size="30" font-weight="700" fill="#ffffff">Choose the Right Size</text>
+</svg>

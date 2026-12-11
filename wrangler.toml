@@ -1,0 +1,31 @@
+# ToiletBuyGuide — Cloudflare Pages configuration.
+#
+# This file documents the setup for the own newsletter system. It is
+# used when deploying with the Wrangler CLI (`wrangler pages deploy`).
+#
+# IMPORTANT: this site is deployed from GitHub (Cloudflare Pages ->
+# connected to tumia2043-tech/toiletbuyguide). For Git-connected Pages
+# projects, the KV binding is set in the Cloudflare dashboard, NOT from
+# this file alone:
+#   Cloudflare dashboard -> Workers & Pages -> toiletbuyguide
+#   -> Settings -> Functions -> KV namespace bindings -> Add binding
+#   Variable name: SUBSCRIBERS
+#   KV namespace:  toiletbuyguide-subscribers (create it first under
+#                   Workers & Pages -> KV, or Storage -> KV)
+# Then redeploy (any push to GitHub main triggers a deploy).
+#
+# Also set this environment variable in the same Settings area
+# (Settings -> Environment variables -> Production):
+#   NEWSLETTER_ADMIN_TOKEN = a long random token you generate yourself
+#   (never commit a real token to the repo). It protects
+#   /admin-subscribers. If it is not set, the admin endpoint stays closed.
+#
+# If you deploy with the CLI instead, replace the placeholder id below
+# with the real KV namespace id (wrangler kv namespace list).
+
+name = "toiletbuyguide"
+pages_build_output_dir = "."
+
+[[kv_namespaces]]
+binding = "SUBSCRIBERS"
+id = "REPLACE_WITH_KV_NAMESPACE_ID"
