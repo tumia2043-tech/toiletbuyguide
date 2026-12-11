@@ -374,3 +374,10 @@ article h3{font-size:24px;line-height:1.18;font-family:Georgia,"Times New Roman"
 .cat-card{padding:0;border-radius:12px}
 .cat-meta{display:block;font-size:13px;color:#5b6b61;padding:8px 16px 0;white-space:nowrap}
 .cat-card .read-more{margin:12px 16px 16px}
+
+/* Mobile table fix (2026-12-12): no image may ever be wider than its container,
+   and plain in-article tables scroll inside their own box instead of breaking the page. */
+img{max-width:100%;height:auto}
+.table-scroll{overflow-x:auto;max-width:100%;margin:18px 0}
+.table-scroll table{margin:0}
+@media(max-width:640px){.table-scroll table{font-size:14px}.table-scroll th,.table-scroll td{padding:10px 12px}}
