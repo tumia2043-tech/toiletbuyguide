@@ -1,6 +1,6 @@
 /* Category pagination — ToiletBuyGuide
-   Shows 4 posts per page (2 per row x 2 rows) in .cat-grid, with Prev / Next.
-   Hides itself when a category has 4 or fewer posts.
+   Shows 10 posts per page (3 per row) in .cat-grid, with Prev / Next.
+   Hides itself when a category has 10 or fewer posts.
    Usage: <div class="cat-grid" data-per-page="4"> ...cards... </div>
           <nav class="cat-pagination"><button class="cat-page-prev">← Prev</button><span class="cat-page-info"></span><button class="cat-page-next">Next →</button></nav> */
 (function () {
