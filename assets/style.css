@@ -316,7 +316,7 @@ article h3{font-size:24px;line-height:1.18;font-family:Georgia,"Times New Roman"
 /* Related posts like the cookware model: title 24px Georgia 700, meta 13px */
 .related-grid{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
 .related-card .related-title{font-size:24px;font-family:Georgia,"Times New Roman",Times,serif;font-weight:700;line-height:1.3;padding:14px 16px 0;color:#0f172a}
-.related-meta{display:block;font-size:13px;color:#5b6b61;padding:8px 16px 0;letter-spacing:.02em}
+.related-meta{display:block;font-size:13px;color:#5b6b61;padding:8px 16px 0;letter-spacing:.02em;white-space:nowrap}
 .related-card .read-more{margin:12px 16px 16px}
 
 /* --- Category pages like the cookware model (Dec 2026) --- */
@@ -356,11 +356,11 @@ article h3{font-size:24px;line-height:1.18;font-family:Georgia,"Times New Roman"
 .card h3{font-size:24px;font-family:Georgia,"Times New Roman",Times,serif;font-weight:700;line-height:1.3;margin:0;padding:14px 16px 0;color:#0f172a}
 .card h3 a{color:#0f172a;text-decoration:none}
 .card h3 a:hover{text-decoration:underline}
-.card .meta{display:block;font-size:13px;color:#5b6b61;padding:8px 16px 0}
+.card .meta{display:block;font-size:13px;color:#5b6b61;padding:8px 16px 0;min-height:0;white-space:nowrap}
 .card .read-more{margin:12px 16px 16px}
 .latest-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
 @media(max-width:820px){.latest-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:560px){.latest-grid{grid-template-columns:1fr}}
-.cat-card{border-radius:12px}
-.cat-meta{display:block;font-size:13px;color:#5b6b61;padding:8px 16px 0}
+.cat-card{padding:0;border-radius:12px}
+.cat-meta{display:block;font-size:13px;color:#5b6b61;padding:8px 16px 0;white-space:nowrap}
 .cat-card .read-more{margin:12px 16px 16px}
