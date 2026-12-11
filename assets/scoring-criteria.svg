@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" role="img" aria-label="The eight criteria ToiletBuyGuide scores in every product guide">
+<rect width="800" height="480" fill="#eef7f7"/>
+<text x="400" y="44" text-anchor="middle" font-family="Arial" font-size="26" font-weight="bold" fill="#0f2a43">What We Score In Every Guide</text>
+<text x="400" y="74" text-anchor="middle" font-family="Arial" font-size="16" fill="#5b6b61">No single score decides a recommendation — fit and the guide's own criteria come first.</text>
+<g font-family="Arial">
+<rect x="40" y="96" width="360" height="76" rx="12" fill="#ffffff" stroke="#14b8a6" stroke-width="3"/><text x="64" y="128" font-size="19" font-weight="bold" fill="#0f2a43">Fit &amp; Compatibility</text><text x="64" y="154" font-size="15" fill="#142433">Does it fit the bowl, rough-in and space?</text>
+<rect x="400" y="96" width="360" height="76" rx="12" fill="#ffffff" stroke="#14b8a6" stroke-width="3"/><text x="424" y="128" font-size="19" font-weight="bold" fill="#0f2a43">Performance</text><text x="424" y="154" font-size="15" fill="#142433">Flush, spray, stain removal — as specified.</text>
+<rect x="40" y="184" width="360" height="76" rx="12" fill="#ffffff" stroke="#14b8a6" stroke-width="3"/><text x="64" y="216" font-size="19" font-weight="bold" fill="#0f2a43">Comfort</text><text x="64" y="242" font-size="15" fill="#142433">Seat height, shape, heat and controls.</text>
+<rect x="400" y="184" width="360" height="76" rx="12" fill="#ffffff" stroke="#14b8a6" stroke-width="3"/><text x="424" y="216" font-size="19" font-weight="bold" fill="#0f2a43">Hygiene &amp; Cleaning</text><text x="424" y="242" font-size="15" fill="#142433">How easy is it to keep clean?</text>
+<rect x="40" y="272" width="360" height="76" rx="12" fill="#ffffff" stroke="#14b8a6" stroke-width="3"/><text x="64" y="304" font-size="19" font-weight="bold" fill="#0f2a43">Installation</text><text x="64" y="330" font-size="15" fill="#142433">Tools, water, power — and when to call a pro.</text>
+<rect x="400" y="272" width="360" height="76" rx="12" fill="#ffffff" stroke="#14b8a6" stroke-width="3"/><text x="424" y="304" font-size="19" font-weight="bold" fill="#0f2a43">Total Cost</text><text x="424" y="330" font-size="15" fill="#142433">Price plus parts, extras and running costs.</text>
+<rect x="40" y="360" width="360" height="76" rx="12" fill="#ffffff" stroke="#14b8a6" stroke-width="3"/><text x="64" y="392" font-size="19" font-weight="bold" fill="#0f2a43">Durability Signals</text><text x="64" y="418" font-size="15" fill="#142433">Materials, hinges, seals, warranty, complaints.</text>
+<rect x="400" y="360" width="360" height="76" rx="12" fill="#ffffff" stroke="#14b8a6" stroke-width="3"/><text x="424" y="392" font-size="19" font-weight="bold" fill="#0f2a43">Value</text><text x="424" y="418" font-size="15" fill="#142433">What you get, against the same-price rivals.</text>
+</g>
+<text x="400" y="464" text-anchor="middle" font-family="Arial" font-size="15" fill="#5b6b61">The criteria are the same for every product in a guide — that is what makes the comparison fair.</text>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" role="img" aria-label="The six steps of the ToiletBuyGuide research process">
+<rect width="900" height="420" fill="#eef7f7"/>
+<text x="450" y="44" text-anchor="middle" font-family="Arial" font-size="26" font-weight="bold" fill="#0f2a43">How Every Guide Is Researched</text>
+<g font-family="Arial" text-anchor="middle">
+<rect x="40" y="70" width="260" height="120" rx="14" fill="#0f2a43"/><text x="170" y="110" font-size="34" font-weight="bold" fill="#2dd4bf">1</text><text x="170" y="140" font-size="18" font-weight="bold" fill="#ffffff">Define the question</text><text x="170" y="166" font-size="15" fill="#d7f3ee">Budget, bowl shape,</text><text x="170" y="184" font-size="15" fill="#d7f3ee">size limits — in writing.</text>
+<rect x="320" y="70" width="260" height="120" rx="14" fill="#0f2a43"/><text x="450" y="110" font-size="34" font-weight="bold" fill="#2dd4bf">2</text><text x="450" y="140" font-size="18" font-weight="bold" fill="#ffffff">Gather specifications</text><text x="450" y="166" font-size="15" fill="#d7f3ee">Manufacturer sheets first,</text><text x="450" y="184" font-size="15" fill="#d7f3ee">retailer listings second.</text>
+<rect x="600" y="70" width="260" height="120" rx="14" fill="#0f2a43"/><text x="730" y="110" font-size="34" font-weight="bold" fill="#2dd4bf">3</text><text x="730" y="140" font-size="18" font-weight="bold" fill="#ffffff">Check the manual</text><text x="730" y="166" font-size="15" fill="#d7f3ee">Installation needs, tools,</text><text x="730" y="184" font-size="15" fill="#d7f3ee">water and power.</text>
+<rect x="40" y="230" width="260" height="120" rx="14" fill="#0f766e"/><text x="170" y="270" font-size="34" font-weight="bold" fill="#ffffff">4</text><text x="170" y="300" font-size="18" font-weight="bold" fill="#ffffff">Read buyer feedback</text><text x="170" y="326" font-size="15" fill="#d7f3ee">Patterns, not star averages.</text><text x="170" y="344" font-size="15" fill="#d7f3ee">Recurring faults count.</text>
+<rect x="320" y="230" width="260" height="120" rx="14" fill="#0f766e"/><text x="450" y="270" font-size="34" font-weight="bold" fill="#ffffff">5</text><text x="450" y="300" font-size="18" font-weight="bold" fill="#ffffff">Compare like with like</text><text x="450" y="326" font-size="15" fill="#d7f3ee">Same shape, same budget,</text><text x="450" y="344" font-size="15" fill="#d7f3ee">same constraints.</text>
+<rect x="600" y="230" width="260" height="120" rx="14" fill="#0f766e"/><text x="730" y="270" font-size="34" font-weight="bold" fill="#ffffff">6</text><text x="730" y="300" font-size="18" font-weight="bold" fill="#ffffff">Recheck prices</text><text x="730" y="326" font-size="15" fill="#d7f3ee">Prices and stock checked</text><text x="730" y="344" font-size="15" fill="#d7f3ee">before publishing.</text>
+</g>
+<path d="M300 130h20" stroke="#0f2a43" stroke-width="4"/><path d="M320 130l-12-8v16z" fill="#0f2a43"/>
+<path d="M580 130h20" stroke="#0f2a43" stroke-width="4"/><path d="M600 130l-12-8v16z" fill="#0f2a43"/>
+<path d="M300 290h20" stroke="#0f2a43" stroke-width="4"/><path d="M320 290l-12-8v16z" fill="#0f2a43"/>
+<path d="M580 290h20" stroke="#0f2a43" stroke-width="4"/><path d="M600 290l-12-8v16z" fill="#0f2a43"/>
+<path d="M730 190v40" stroke="#0f2a43" stroke-width="4"/>
+<text x="450" y="392" text-anchor="middle" font-family="Arial" font-size="16" fill="#5b6b61">A product is recommended only if it meets the guide's own criteria — and the guide states them.</text>
+</svg>
