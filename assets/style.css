@@ -263,3 +263,42 @@ article table{margin:22px 0}
 /* Product card head: badge top-right (cookware), score right-aligned below title */
 .tbg-card-head{display:block;text-align:right;margin:-10px -14px 12px 0}
 .tbg-card-score-row{text-align:right;margin:0 0 16px}
+
+/* --- Cookware-model font sizes (audit 2026-12-11, affordablekitchenguide.com) --- */
+/* Headings: Georgia serif, weight 700, line-height 1.18 (cookware model) */
+h1{font-size:36px;line-height:1.18;font-family:Georgia,"Times New Roman",Times,serif;font-weight:700}
+article h2{font-size:30px;line-height:1.18;font-family:Georgia,"Times New Roman",Times,serif;font-weight:700}
+article h3{font-size:24px;line-height:1.18;font-family:Georgia,"Times New Roman",Times,serif;font-weight:700}
+.tbg-product-card h2.tbg-product-title{font-family:Georgia,"Times New Roman",Times,serif}
+.tbg-winner-body h3{font-family:Georgia,"Times New Roman",Times,serif}
+/* Homepage cards: title 20px Georgia 700, excerpt 17px (cookware) */
+.card h3{font-size:20px;font-family:Georgia,"Times New Roman",Times,serif;font-weight:700}
+.card h3+p{font-size:17px;line-height:1.7}
+/* Sidebar: widget titles ~24px Georgia 700, links 17px (cookware) */
+.widget h2,.widget h3,.post-sidebar h2,.post-sidebar h3{font-size:24px;font-family:Georgia,"Times New Roman",Times,serif;font-weight:700;line-height:1.18}
+.sidebar-list a{font-size:17px}
+/* Header: menu 15.2px weight 600, tagline 16px Georgia italic (cookware) */
+.main-nav a{font-size:15.2px;font-weight:600}
+.brand{font-family:Georgia,"Times New Roman",Times,serif}
+.brand small{font-size:16px;font-family:Georgia,"Times New Roman",Times,serif;font-style:italic;font-weight:400}
+/* Footer: brand 28px Georgia 700, copyright 16px, footer headings 24px Georgia 700 */
+.footer-brand{font-size:28px;font-family:Georgia,"Times New Roman",Times,serif;font-weight:700}
+.footer-bottom{font-size:16px}
+.site-footer h3{font-size:24px;font-family:Georgia,"Times New Roman",Times,serif;font-weight:700}
+/* Comparison table: rank 12px/800, product-name link 15.5px/700 (cookware) */
+.tbg-comp-table td:first-child strong{font-size:12px;font-weight:800}
+.tbg-comp-table td:nth-child(2) a{font-size:15.5px;font-weight:700}
+/* Score pill: rating 11.5px, star 12px (cookware) */
+.tbg-score{font-size:11.5px}
+.tbg-score .tbg-star{font-size:12px}
+/* Product card: intro 15px, section headings 11.5px/800 uppercase, feature items 14px,
+   best-for text 14px/500, why text 14.5px, middle button 13.5px, bottom button 15px */
+.tbg-product-card>p{font-size:15px}
+.tbg-product-card h3{font-size:11.5px;font-weight:800;text-transform:uppercase;letter-spacing:.06em}
+.tbg-product-card ul li{font-size:14px}
+.tbg-bestfor p{font-size:14px;font-weight:500}
+.tbg-why p{font-size:14.5px}
+.tbg-product-img+p .tbg-gold-btn{font-size:13.5px}
+.tbg-why+p .tbg-gold-btn{font-size:15px}
+/* Winner box button 14px (cookware) */
+.tbg-winner-box .tbg-gold-btn{font-size:14px}
