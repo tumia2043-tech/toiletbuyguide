@@ -381,3 +381,18 @@ img{max-width:100%;height:auto}
 .table-scroll{overflow-x:auto;max-width:100%;margin:18px 0}
 .table-scroll table{margin:0}
 @media(max-width:640px){.table-scroll table{font-size:14px}.table-scroll th,.table-scroll td{padding:10px 12px}}
+
+/* Comparison table, cookware-screenshot design (2026-12-12): rank circle overlapping
+   the thumbnail, badge + score + name only in the Product column (no price/spec
+   details — those live in the product cards), short "View on Amazon" button. */
+.tbg-comp-table td:first-child{position:relative}
+.tbg-rank{position:absolute;top:10px;left:10px;z-index:1;display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;border-radius:50%;color:#fff;font-size:14px;font-weight:800;line-height:1;box-shadow:0 2px 6px rgba(15,23,42,.3);border:2px solid #fff}
+.tbg-rank-1{background:linear-gradient(135deg,#4318ff,#7c3aed)}
+.tbg-rank-2{background:linear-gradient(135deg,#059669,#10b981)}
+.tbg-rank-3{background:linear-gradient(135deg,#ea580c,#f97316)}
+.tbg-rank-4,.tbg-rank-5,.tbg-rank-6,.tbg-rank-7,.tbg-rank-8,.tbg-rank-9,.tbg-rank-10{background:linear-gradient(135deg,#475569,#94a3b8)}
+.tbg-comp-table td:nth-child(2) a{color:#0f172a;text-decoration:none}
+.tbg-comp-table td:nth-child(2) a:hover{color:#4338ca;text-decoration:underline}
+.tbg-comp-table thead th:nth-child(3){text-align:right}
+.tbg-comp-table td:nth-child(3){text-align:right}
+.tbg-comp-table tbody tr:nth-child(even){background:#faf9ff}
