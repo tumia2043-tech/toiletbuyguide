@@ -211,3 +211,34 @@ article table{margin:22px 0}
 /* Gold button (reusable) */
 .tbg-gold-btn{display:inline-flex;align-items:center;justify-content:center;background:linear-gradient(180deg,#ffe17a 0%,#f7c600 100%);border:1px solid #e3b000;color:#111;height:38px;padding:0 18px;border-radius:999px;font-weight:800;font-size:12.5px;letter-spacing:.02em;box-shadow:0 4px 12px -2px rgba(227,176,0,.45),inset 0 1px 0 rgba(255,255,255,.6);white-space:nowrap;text-decoration:none;cursor:pointer}
 .tbg-gold-btn:hover{background:linear-gradient(180deg,#ffe98f 0%,#ffcf1a 100%);color:#111}
+
+/* --- Cookware HTML analysis refinements (Dec 2026) --- */
+/* Table head: dark indigo gradient */
+.tbg-comp-table thead th{background:linear-gradient(135deg,#1e1b4b 0%,#312e81 55%,#4338ca 100%);color:#fff;font-size:11.5px;font-weight:800;text-transform:uppercase;letter-spacing:.08em;text-align:center}
+.tbg-comp-table thead th:nth-child(2){text-align:left}
+/* Score pill: amber gradient, right aligned */
+.tbg-score{display:inline-flex;align-items:center;gap:5px;background:linear-gradient(135deg,#fffbeb 0%,#fef3c7 100%);border:1px solid #fcd34d;color:#92400e;padding:4px 12px;border-radius:999px;font-size:12.5px;font-weight:800;line-height:1.3;letter-spacing:.01em;white-space:nowrap}
+.tbg-score .tbg-star{color:#f59e0b;font-size:13px;line-height:1}
+/* Best For box: green gradient + target icon */
+.tbg-bestfor{display:flex;align-items:flex-start;gap:12px;margin:0 0 18px;background:linear-gradient(135deg,#f0fdf4 0%,#ecfdf5 100%);border:1px solid #bbf7d0;border-radius:14px;padding:14px 16px}
+.tbg-bestfor-icon{flex:0 0 34px;width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,#16a34a,#22c55e);color:#fff;font-size:16px;display:inline-flex;align-items:center;justify-content:center;line-height:1;box-shadow:0 4px 10px -4px rgba(22,163,74,.6)}
+.tbg-bestfor p{margin:0}
+/* Pros/Cons two-column grid */
+.tbg-pros-cons{display:flex;gap:14px;flex-wrap:wrap;margin:0 0 18px;text-align:left}
+.tbg-pros-cons>div{flex:1 1 240px;min-width:0;border-radius:14px;padding:16px 18px 8px}
+.tbg-pros{background-color:#f0fdf4;border:1px solid #bbf7d0}
+.tbg-cons{background-color:#fef2f2;border:1px solid #fecaca}
+.tbg-pros-cons h3{margin:0 0 8px;font-size:15px}
+.tbg-pros-cons ul{margin:0 0 8px;padding-left:18px}
+.tbg-pros-cons li{margin-bottom:6px}
+/* Why We Recommend box */
+.tbg-why{display:flex;align-items:flex-start;gap:12px;margin:0 0 18px;background:linear-gradient(135deg,#fffbeb 0%,#fefce8 100%);border:1px solid #fde68a;border-radius:14px;padding:14px 16px}
+.tbg-why-icon{flex:0 0 34px;width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,#d97706,#f59e0b);color:#fff;font-size:16px;display:inline-flex;align-items:center;justify-content:center;line-height:1;box-shadow:0 4px 10px -4px rgba(217,119,6,.6)}
+.tbg-why p{margin:0}
+/* Product title inside card */
+.tbg-product-card h2.tbg-product-title{margin:0 0 10px;font-size:23px;font-weight:800;line-height:1.3;letter-spacing:-.01em}
+.tbg-product-card h2.tbg-product-title a{color:#0f172a;text-decoration:none}
+/* Card header: badge left, score pill right-aligned */
+.tbg-card-head{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin:0 0 14px}
+.tbg-card-head .tbg-badge-big{flex:0 0 auto}
+.tbg-card-head .tbg-score{flex:0 0 auto}
