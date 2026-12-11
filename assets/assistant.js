@@ -9,11 +9,11 @@
   var DATA = (typeof window !== "undefined" && window.TBG_ASSISTANT) || null;
   if (!DATA) return;
 
-  // --- URL prefix: pages in posts/ and categories/ need "../" ---
+  // --- URL prefix: pages in categories/ and samples/ need "../" ---
   function prefix() {
     try {
       var p = window.location.pathname || "";
-      if (p.indexOf("/posts/") !== -1 || p.indexOf("/categories/") !== -1) return "../";
+      if (p.indexOf("/categories/") !== -1 || p.indexOf("/samples/") !== -1) return "../";
     } catch (e) {}
     return "";
   }

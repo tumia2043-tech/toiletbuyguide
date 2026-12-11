@@ -4,7 +4,7 @@
 // The assistant must NEVER invent an answer: if no entry matches, it says the
 // information is not available on ToiletBuyGuide yet and suggests the closest
 // related article. URLs are site-root-relative; assets/assistant.js resolves
-// them for pages in subfolders (posts/, categories/).
+// them for pages in subfolders (categories/).
 // HOW TO UPDATE: when a new article is published, add it to `articles` and add
 // matching Q&A entries to `faqs`. Prices in answers were checked 11 Dec 2026
 // and can change — the assistant always says so.
@@ -16,7 +16,7 @@ window.TBG_ASSISTANT = {
       id: "slim-bidet-under-300",
       title: "Best Slim Elongated Bidet Seat for Small Bathrooms Under $300",
       category: "Bidet Seats",
-      url: "posts/best-slim-elongated-bidet-seat-for-small-bathrooms-under-300.html",
+      url: "best-slim-elongated-bidet-seat-for-small-bathrooms-under-300.html",
       excerpt: "Compare 10 slim elongated bidet seats under $300 for small bathrooms, with fit notes, pros, cons and installation needs.",
       keywords: ["slim", "elongated", "bidet", "small bathroom", "under 300", "low profile", "thin", "alpha gx wave", "bemis renew", "brondell ecoseat", "bio bidet", "kohler purewash", "anzzi minnow", "american standard aquawash"],
       facts: [
@@ -33,7 +33,7 @@ window.TBG_ASSISTANT = {
       id: "choose-bidet-size",
       title: "How to Choose Bidet Seat Size for an Elongated Toilet",
       category: "Buying Guides",
-      url: "posts/how-to-choose-bidet-seat-size-for-elongated-toilet.html",
+      url: "how-to-choose-bidet-seat-size-for-elongated-toilet.html",
       excerpt: "Choose the right elongated bidet seat size by bowl length, bolt spacing, rear clearance, width and controls.",
       keywords: ["size", "elongated", "bidet seat size", "choose", "fit", "bowl", "bolt spacing", "rear clearance", "round", "width", "controls", "small bathroom", "electric", "non-electric"],
       facts: [
@@ -49,7 +49,7 @@ window.TBG_ASSISTANT = {
       id: "measure-elongated",
       title: "How to Measure an Elongated Toilet Seat for Bidet Installation",
       category: "Buying Guides",
-      url: "posts/how-to-measure-elongated-toilet-seat-for-bidet-installation.html",
+      url: "how-to-measure-elongated-toilet-seat-for-bidet-installation.html",
       excerpt: "Step-by-step measurements for elongated bidet installation: bolt holes, bowl length, rear clearance, width, water and power.",
       keywords: ["measure", "measuring", "elongated", "installation", "install", "bolt holes", "bowl length", "rear clearance", "tape measure", "spacing", "width", "water", "power", "tools"],
       facts: [
@@ -64,7 +64,7 @@ window.TBG_ASSISTANT = {
       id: "portable-camping-toilet",
       title: "Best Portable Camping Toilet for Car Camping: How to Choose",
       category: "Buying Guides",
-      url: "posts/best-portable-camping-toilet-for-car-camping.html",
+      url: "best-portable-camping-toilet-for-car-camping.html",
       excerpt: "A practical buying guide to folding, cassette, bucket and composting toilets for SUV and car camping.",
       keywords: ["portable", "camping", "car camping", "folding", "cassette", "bucket", "composting", "suv", "types"],
       facts: [
@@ -76,7 +76,7 @@ window.TBG_ASSISTANT = {
       id: "compact-suv-toilet",
       title: "Best Portable Toilet for Compact SUV Storage",
       category: "Buying Guides",
-      url: "posts/best-portable-toilet-for-compact-suv-storage.html",
+      url: "best-portable-toilet-for-compact-suv-storage.html",
       excerpt: "What to look for when cargo space is tight: folded size, weight, seat height and waste bags.",
       keywords: ["compact suv", "storage", "suv", "portable", "folded size", "weight", "seat height", "cargo"],
       facts: [
@@ -88,7 +88,7 @@ window.TBG_ASSISTANT = {
       id: "privacy-tent",
       title: "Best Privacy Tent for a Camping Toilet: Buying Guide",
       category: "Buying Guides",
-      url: "posts/best-privacy-tent-for-camping-toilet.html",
+      url: "best-privacy-tent-for-camping-toilet.html",
       excerpt: "Size, height, ventilation, doors and setup tips for a private toilet or shower tent.",
       keywords: ["privacy tent", "tent", "shower tent", "ventilation", "height", "setup", "camping"],
       facts: [
@@ -100,7 +100,7 @@ window.TBG_ASSISTANT = {
       id: "car-camping-setup",
       title: "Complete Car Camping Bathroom Setup for Beginners",
       category: "Buying Guides",
-      url: "posts/car-camping-bathroom-setup-for-beginners.html",
+      url: "car-camping-bathroom-setup-for-beginners.html",
       excerpt: "Build a simple, private and clean camp bathroom with a toilet, privacy tent and accessories.",
       keywords: ["car camping", "setup", "beginners", "bathroom setup", "camp bathroom", "placement"],
       facts: [
@@ -112,7 +112,7 @@ window.TBG_ASSISTANT = {
       id: "folding-vs-cassette",
       title: "Folding vs Cassette Camping Toilet: Which Should You Buy?",
       category: "Buying Guides",
-      url: "posts/folding-vs-cassette-camping-toilet.html",
+      url: "folding-vs-cassette-camping-toilet.html",
       excerpt: "Compare storage, comfort, odour control, cleaning and cost before choosing a camping toilet.",
       keywords: ["folding", "cassette", "versus", "vs", "compare", "comparison", "storage", "comfort", "odour", "cleaning", "cost"],
       facts: [
@@ -124,7 +124,7 @@ window.TBG_ASSISTANT = {
       id: "soft-close-toilet-seat-wont-loosen",
       title: "Best Soft Close Elongated Toilet Seat That Wont Loosen",
       category: "Toilet Seats",
-      url: "posts/best-soft-close-elongated-toilet-seat-that-wont-loosen.html",
+      url: "best-soft-close-elongated-toilet-seat-that-wont-loosen.html",
       excerpt: "Compare 10 soft close elongated toilet seats that will not loosen, with Stay-Tite fastening, verified prices and fit notes.",
       keywords: ["soft close", "toilet seat", "elongated", "wont loosen", "will not loosen", "stay-tite", "sta-tite", "loose toilet seat", "wobbly seat", "tighten toilet seat", "bemis affinity", "kohler cachet", "mayfair cassel", "nextstep2"],
       facts: [
@@ -140,7 +140,7 @@ window.TBG_ASSISTANT = {
       id: "compact-toilet-low-water",
       title: "Best Compact Toilet for Small Bathroom with Low Water Usage",
       category: "Best Toilets",
-      url: "posts/best-compact-toilet-for-small-bathroom-with-low-water-usage.html",
+      url: "best-compact-toilet-for-small-bathroom-with-low-water-usage.html",
       excerpt: "Compare 10 compact toilets for small bathrooms that use 1.28 GPF or less, with verified prices, dimensions, rough-in and MaP flush scores.",
       keywords: ["compact", "compact toilet", "small bathroom", "low water", "water usage", "1.28", "gpf", "rough-in", "round", "toto aquia", "niagara stealth", "cadet 3", "cimarron", "santa rosa", "gerber viper", "canest", "casta diva", "simple project", "map score"],
       facts: [
@@ -155,7 +155,7 @@ window.TBG_ASSISTANT = {
       id: "dispose-waste",
       title: "How to Dispose of Camping Toilet Waste Safely",
       category: "Buying Guides",
-      url: "posts/how-to-dispose-of-camping-toilet-waste-safely.html",
+      url: "how-to-dispose-of-camping-toilet-waste-safely.html",
       excerpt: "Safe, responsible disposal for bag toilets, cassette tanks and composting toilets.",
       keywords: ["dispose", "disposal", "waste", "empty", "dump", "bag", "cassette tank", "composting", "safe"],
       facts: [
