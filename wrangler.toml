@@ -1,12 +1,18 @@
-# ToiletBuyGuide — Cloudflare Pages configuration.
+# ToiletBuyGuide — Cloudflare Pages configuration notes.
 #
-# This file documents the setup for the own newsletter system. It is
-# used when deploying with the Wrangler CLI (`wrangler pages deploy`).
+# This file intentionally contains NO wrangler config (no name,
+# pages_build_output_dir, or kv_namespaces). The site is a static
+# Pages site deployed from GitHub (tumia2043-tech/toiletbuyguide),
+# and the Pages dashboard settings are the source of truth.
 #
-# IMPORTANT: this site is deployed from GitHub (Cloudflare Pages ->
-# connected to tumia2043-tech/toiletbuyguide). For Git-connected Pages
-# projects, the KV binding is set in the Cloudflare dashboard, NOT from
-# this file alone:
+# Why: an earlier wrangler.toml with pages_build_output_dir = "."
+# plus a placeholder KV id, together with a Deploy command of
+# "npx wrangler deploy", made every build fail with
+# "Missing entry-point to Worker script or to assets directory",
+# so the old deployment kept serving. Do NOT add a wrangler
+# deploy command or a placeholder KV id back here.
+#
+# Newsletter own system (functions/):
 #   Cloudflare dashboard -> Workers & Pages -> toiletbuyguide
 #   -> Settings -> Functions -> KV namespace bindings -> Add binding
 #   Variable name: SUBSCRIBERS
@@ -20,12 +26,8 @@
 #   (never commit a real token to the repo). It protects
 #   /admin-subscribers. If it is not set, the admin endpoint stays closed.
 #
-# If you deploy with the CLI instead, replace the placeholder id below
-# with the real KV namespace id (wrangler kv namespace list).
-
-name = "toiletbuyguide"
-pages_build_output_dir = "."
-
-[[kv_namespaces]]
-binding = "SUBSCRIBERS"
-id = "REPLACE_WITH_KV_NAMESPACE_ID"
+# Dashboard build settings that must stay as they are:
+#   Build command: None
+#   Deploy command: (empty — Pages deploys itself; do NOT set
+#   "npx wrangler deploy" here, it fails the build)
+#   Root directory: /
