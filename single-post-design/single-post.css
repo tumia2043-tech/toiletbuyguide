@@ -227,3 +227,12 @@ img{max-width:100%;height:auto}
 .tbg-comp-table thead th:nth-child(3){text-align:right}
 .tbg-comp-table td:nth-child(3){text-align:right}
 .tbg-comp-table tbody tr:nth-child(even){background:#faf9ff}
+
+/* 2026-12-12 batch mirror: font specificity + mobile space v2 */
+.tbg-product-card>p.tbg-spec-line{font-size:15px}
+.tbg-product-card>p.tbg-price{font-size:18px}
+@media(max-width:640px){
+  .tbg-product-card{padding-left:10px;padding-right:10px}
+  .tbg-keyfeat,.tbg-bestfor,.tbg-pros,.tbg-cons,.tbg-why{padding-left:10px;padding-right:10px}
+  .tbg-keyfeat ul{padding-left:16px}
+}

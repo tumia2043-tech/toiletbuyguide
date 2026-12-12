@@ -396,3 +396,20 @@ img{max-width:100%;height:auto}
 .tbg-comp-table thead th:nth-child(3){text-align:right}
 .tbg-comp-table td:nth-child(3){text-align:right}
 .tbg-comp-table tbody tr:nth-child(even){background:#faf9ff}
+
+/* 2026-12-12 batch: font specificity fixes (spec 15px, price 18px win over .tbg-product-card>p) */
+.tbg-product-card>p.tbg-spec-line{font-size:15px}
+.tbg-product-card>p.tbg-price{font-size:18px}
+/* tap targets: nav/footer/sidebar links */
+.main-nav a{padding-top:10px;padding-bottom:10px}
+footer a{display:inline-block;padding:6px 2px}
+.sidebar-list a{padding-top:6px;padding-bottom:6px}
+/* mobile space v2 + H1 28px (appended last so it wins the cascade) */
+@media(max-width:640px){
+  main{padding-left:0;padding-right:0}
+  article{padding-left:8px;padding-right:8px;border-left:none;border-right:none;border-radius:0}
+  .tbg-product-card{padding-left:10px;padding-right:10px}
+  .tbg-keyfeat,.tbg-bestfor,.tbg-pros,.tbg-cons,.tbg-why{padding-left:10px;padding-right:10px}
+  .tbg-keyfeat ul{padding-left:16px}
+  h1{font-size:28px}
+}

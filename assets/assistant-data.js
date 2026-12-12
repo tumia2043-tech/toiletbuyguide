@@ -13,6 +13,37 @@ window.TBG_ASSISTANT = {
   fallback: "This information is not available on ToiletBuyGuide yet. I can only answer from the guides published on this site, so I will not guess. Here are the closest guides we do have:",
   articles: [
     {
+      id: "bathroom-accessories-no-drilling",
+      title: "Best Bathroom Accessories for Small Bathroom Without Drilling",
+      category: "Bathroom Accessories",
+      url: "best-bathroom-accessories-for-small-bathroom-without-drilling.html",
+      excerpt: "Compare 10 no-drill bathroom accessories for a small bathroom: adhesive, suction, tension, over-door and freestanding picks.",
+      keywords: ["bathroom accessories", "without drilling", "no drill", "small bathroom storage", "adhesive shower caddy", "suction caddy", "tension pole", "over toilet storage", "command hooks", "renter bathroom"],
+      facts: [
+        "Best overall: YASONIC Adhesive Shower Caddy 6 Pack — 304 stainless steel, stated 40 lb maximum, regular price seen $25.99 in late Nov 2026.",
+        "Best no-adhesive options: Foukus tension pole caddy, GloTika over-toilet frame and a freestanding toilet paper stand touch no wall finish.",
+        "Command Large Bath Hooks hold up to 5 lb each and remove cleanly; $9.67 checked 11 Dec 2026.",
+        "Adhesive and suction need smooth glazed tile or glass; they fail on textured tile, grout lines and wallpaper.",
+        "Several prices could not be verified on 12 Dec 2026 and are labelled as such in the guide — always check the live Amazon listing."
+      ]
+    },
+    {
+      id: "toilet-cleaner-hard-water-rust",
+      title: "Best Toilet Bowl Cleaner for Hard Water Stains and Rust Rings",
+      category: "Toilet Cleaners",
+      url: "best-toilet-bowl-cleaner-for-hard-water-stains-and-rust-rings.html",
+      excerpt: "Compare 10 toilet bowl cleaners for hard water stains and rust rings: acid gels, iron remover, gentler descalers and pumice.",
+      keywords: ["toilet bowl cleaner", "hard water stains", "rust rings", "limescale", "zep acidic", "lysol power", "iron out", "pumie", "pumice", "clr", "toilet ring"],
+      facts: [
+        "Strongest for old scale: Zep Acidic Toilet Bowl Cleaner 32 oz — hydrochloric acid gel; 2-pack seen $11.38 on 11 Dec 2026.",
+        "Best weekly gel: Lysol Power 24 oz — 9.5% hydrochloric acid, bleach-free, label states septic safe; 2-pack $4.49 checked 10 Dec 2026.",
+        "Bleach does not dissolve mineral or rust rings, and bleach must never be mixed with acidic cleaners — the mix releases chlorine gas.",
+        "Iron OUT tank tablets prevent orange rust streaks returning; six tablets seen $7.96 in Nov 2026.",
+        "A wet PUMIE pumice stick removes waterline rings on porcelain with no chemicals; 2-pack $9.99 checked 11 Dec 2026.",
+        "Prices were checked around 12 Dec 2026 and can change — always check the Amazon page before buying."
+      ]
+    },
+    {
       id: "slim-bidet-under-300",
       title: "Best Slim Elongated Bidet Seat for Small Bathrooms Under $300",
       category: "Bidet Seats",
@@ -166,6 +197,16 @@ window.TBG_ASSISTANT = {
     }
   ],
   faqs: [
+    {
+      keywords: ["bathroom accessories without drilling", "no drill bathroom storage", "renter bathroom storage", "adhesive shower caddy"],
+      answer: "Our guide compares 10 no-drill accessories for a small bathroom. Best overall: YASONIC Adhesive Shower Caddy 6 Pack (304 stainless steel, stated 40 lb maximum). For strict leases, the Foukus tension pole, GloTika over-toilet frame and freestanding paper stand touch no wall finish. Command Large Bath Hooks ($9.67 checked 11 Dec 2026) remove cleanly. Adhesive and suction need smooth tile or glass. Prices can change — check Amazon before buying.",
+      links: ["bathroom-accessories-no-drilling"]
+    },
+    {
+      keywords: ["toilet bowl cleaner hard water", "rust ring toilet", "remove limescale toilet", "best toilet cleaner stains"],
+      answer: "Match the cleaner to the stain: white crust is limescale and orange streaks are rust, and both need acid or pumice — bleach does not dissolve mineral rings. Strongest: Zep Acidic gel. Best weekly gel: Lysol Power ($4.49 for a 2-pack checked 10 Dec 2026). Iron OUT tablets prevent rust returning, and a wet PUMIE stick removes rings with no chemicals. Never mix bleach with acidic cleaners. Prices can change — check Amazon before buying.",
+      links: ["toilet-cleaner-hard-water-rust"]
+    },
     {
       keywords: ["loose toilet seat", "toilet seat wont stay tight", "toilet seat keeps loosening", "wobbly toilet seat", "stay-tite", "sta-tite"],
       answer: "Our guide compares 10 soft close elongated toilet seats that will not loosen (prices checked 12 December 2026 — they can change). Best overall: Bemis Affinity 1200E4 000, last seen $71.74 on Amazon and out of stock new at our last check, with Stay-Tite nuts that tighten from under the bowl and snap off at the correct torque. Best value: Mayfair Cassel 1847SLOW 000 — Amazon showed no featured offers at our last check; other sellers list it around $35–$45. Cheapest verified price: Bemis 7300SLEC 000, $28.00. The Kohler Cachet ReadyLatch, $33.99, is the only top-mount seat — it tightens from above the bowl.",
