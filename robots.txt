@@ -1,3 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /tlbg
+Disallow: /tlbg.html
 Sitemap: https://toiletbuyguide.com/sitemap.xml
