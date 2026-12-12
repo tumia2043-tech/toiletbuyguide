@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Posts Dashboard — ToiletBuyGuide</title>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;background:#f0f0f1;color:#1d2327;font-size:14px}
+a{color:#2271b1;text-decoration:none}
+a:hover{color:#135e96;text-decoration:underline}
+.topbar{background:#1d2327;color:#fff;padding:0 16px;height:46px;display:flex;align-items:center;gap:14px;position:sticky;top:0;z-index:50}
+.topbar .brand{font-weight:700;font-size:15px}
+.topbar .brand span{color:#72aee6}
+.topbar .spacer{flex:1}
+.topbar button{background:none;border:1px solid #50575e;color:#eee;border-radius:4px;padding:5px 12px;cursor:pointer;font-size:13px}
+.topbar button:hover{border-color:#72aee6;color:#fff}
+.wrap{max-width:1180px;margin:0 auto;padding:18px 14px 60px}
+h1.page{font-size:23px;font-weight:400;margin:6px 0 4px;display:inline-block}
+.addbtn{display:inline-block;margin-left:10px;border:1px solid #2271b1;color:#2271b1;border-radius:3px;padding:3px 10px;font-size:13px;background:#f6f7f7;vertical-align:middle}
+.note{background:#fff;border-left:4px solid #dba617;padding:10px 14px;margin:14px 0;box-shadow:0 1px 2px rgba(0,0,0,.06);line-height:1.55}
+.counts{margin:12px 0 8px;font-size:13px}
+.counts a{cursor:pointer}
+.counts .sep{color:#c3c4c7;margin:0 5px}
+.counts .active{color:#000;font-weight:700;text-decoration:none}
+.toolbar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:10px 0}
+.toolbar select,.toolbar input[type=search]{padding:6px 8px;border:1px solid #8c8f94;border-radius:4px;background:#fff;font-size:14px}
+.toolbar input[type=search]{min-width:200px;flex:1;max-width:340px}
+.btn{background:#2271b1;border:1px solid #2271b1;color:#fff;border-radius:3px;padding:6px 14px;cursor:pointer;font-size:13px}
+.btn:hover{background:#135e96}
+.btn.secondary{background:#f6f7f7;color:#2271b1}
+.btn.secondary:hover{background:#eef4fa}
+.btn.danger{background:#b32d2e;border-color:#b32d2e}
+table.posts{width:100%;border-collapse:collapse;background:#fff;box-shadow:0 1px 2px rgba(0,0,0,.06)}
+table.posts th{text-align:left;padding:9px 10px;border-bottom:1px solid #c3c4c7;font-weight:600;font-size:13px;background:#fff}
+table.posts td{padding:9px 10px;border-bottom:1px solid #e2e4e7;vertical-align:top}
+table.posts tr:nth-child(even) td{background:#f6f7f7}
+.thumb{width:64px;height:40px;object-fit:cover;border-radius:3px;background:#dcdcde;display:block}
+.titlecell .t{font-weight:600;font-size:14px;color:#2271b1}
+.titlecell .slug{color:#646970;font-size:12px;word-break:break-all}
+.rowactions{margin-top:3px;font-size:12.5px;color:#c3c4c7}
+.rowactions a{cursor:pointer}
+.rowactions .del{color:#b32d2e}
+.badge{display:inline-block;padding:1px 8px;border-radius:10px;font-size:11.5px;font-weight:600;white-space:nowrap}
+.b-pub{background:#d7f0d7;color:#116611}
+.b-sch{background:#fdeec9;color:#7a5b00}
+.b-del{background:#f8d7d7;color:#8a1f1f}
+.b-edit{background:#dbeafe;color:#1e40af}
+.b-date{background:#e9d5ff;color:#5b21b6}
+.muted{color:#646970;font-size:12.5px}
+.editpanel{background:#fff;border:1px solid #c3c4c7;border-radius:4px;padding:14px;margin:12px 0;box-shadow:0 1px 3px rgba(0,0,0,.08)}
+.editpanel textarea{width:100%;min-height:80px;padding:8px;border:1px solid #8c8f94;border-radius:4px;font-family:inherit;font-size:14px}
+.editpanel input[type=date]{padding:6px 8px;border:1px solid #8c8f94;border-radius:4px;font-size:14px}
+.hidden{display:none!important}
+.loginbox{max-width:360px;margin:70px auto;background:#fff;padding:26px 24px;box-shadow:0 1px 4px rgba(0,0,0,.12);border-radius:4px}
+.loginbox h2{margin:0 0 4px;font-size:20px;font-weight:600;text-align:center}
+.loginbox .sub{text-align:center;color:#646970;margin-bottom:18px;font-size:13px}
+.loginbox label{display:block;margin:12px 0 4px;font-size:13px}
+.loginbox input{width:100%;padding:8px 10px;border:1px solid #8c8f94;border-radius:4px;font-size:15px}
+.loginbox .btn{width:100%;margin-top:18px;padding:9px;font-size:14px}
+.loginbox .err{color:#b32d2e;font-size:13px;margin-top:10px;min-height:16px}
+.loginbox .hint{color:#646970;font-size:12px;margin-top:14px;line-height:1.5}
+.footer{color:#646970;font-size:12.5px;margin-top:22px;line-height:1.6}
+@media(max-width:760px){
+  table.posts th:nth-child(4),table.posts td:nth-child(4),
+  table.posts th:nth-child(6),table.posts td:nth-child(6){display:none}
+  .thumb{width:48px;height:32px}
+  .wrap{padding:12px 8px 50px}
+}
+</style>
+</head>
+<body>
+
+<div id="loginView">
+  <div class="loginbox">
+    <h2>ToiletBuyGuide</h2>
+    <div class="sub" id="loginSub">Dashboard login</div>
+    <label for="loginUser">Username</label>
+    <input id="loginUser" type="text" autocomplete="username" placeholder="admin">
+    <label for="loginPass">Password</label>
+    <input id="loginPass" type="password" autocomplete="current-password">
+    <div id="confirmRow" class="hidden">
+      <label for="loginPass2">Confirm password</label>
+      <input id="loginPass2" type="password" autocomplete="new-password">
+    </div>
+    <button class="btn" id="loginBtn">Log In</button>
+    <div class="err" id="loginErr"></div>
+    <div class="hint" id="loginHint"></div>
+  </div>
+</div>
+
+<div id="dashView" class="hidden">
+  <div class="topbar">
+    <div class="brand">Toilet<span>BuyGuide</span> Dashboard</div>
+    <div class="spacer"></div>
+    <span id="whoami" style="font-size:13px;color:#c3c4c7"></span>
+    <button id="logoutBtn">Log Out</button>
+  </div>
+  <div class="wrap">
+    <h1 class="page">Posts</h1>
+    <a class="addbtn" id="addNewBtn" href="#">Add New (note)</a>
+
+    <div class="note">
+      <strong>Note:</strong> Eita static dashboard — ekhane Edit / Delete / Schedule mark korle live site sathe sathe change hobe na.
+      Mark gula ei browser a save thakbe. Niche <strong>"Copy instructions for Muse"</strong> button a click kore list ta copy kore Muse ke pathao —
+      Muse tokhon site a apply kore push + deploy kore dibe.
+      <br><span class="muted" id="dataAsOf"></span>
+    </div>
+
+    <div class="counts" id="countsRow"></div>
+
+    <div class="toolbar">
+      <select id="bulkAction">
+        <option value="">Bulk actions</option>
+        <option value="delete">Mark for delete</option>
+        <option value="clear">Clear marks</option>
+      </select>
+      <button class="btn secondary" id="bulkApply">Apply</button>
+      <select id="catFilter"><option value="">All Categories</option></select>
+      <input type="search" id="searchBox" placeholder="Search posts...">
+      <button class="btn" id="copyBtn">Copy instructions for Muse</button>
+      <button class="btn secondary" id="clearMarksBtn">Clear all marks</button>
+    </div>
+    <div class="muted" id="copyMsg" style="margin:4px 0 8px"></div>
+
+    <div id="editPanel" class="editpanel hidden">
+      <strong id="editTitle"></strong>
+      <div class="muted" id="editSlug" style="margin:2px 0 10px"></div>
+      <label style="font-size:13px">Edit instruction / note (Muse er jonno likho)</label>
+      <textarea id="editNote" placeholder="Example: Title change koro, price update koro, notun product add koro..."></textarea>
+      <div style="margin-top:10px;display:flex;gap:14px;flex-wrap:wrap;align-items:center">
+        <label style="font-size:13px">Schedule date: <input type="date" id="editDate"></label>
+        <button class="btn" id="editSave">Save mark</button>
+        <button class="btn secondary" id="editCancel">Cancel</button>
+      </div>
+    </div>
+
+    <table class="posts">
+      <thead>
+        <tr>
+          <th style="width:28px"><input type="checkbox" id="checkAll"></th>
+          <th style="width:76px">Featured</th>
+          <th>Title</th>
+          <th>Category</th>
+          <th>Type</th>
+          <th>Words</th>
+          <th>Status</th>
+          <th>Date</th>
+        </tr>
+      </thead>
+      <tbody id="postRows"></tbody>
+    </table>
+
+    <div class="footer">
+      Password bhule gele: browser settings theke ei site er storage/data clear korlei password reset hoye jabe, tarpor notun password set korte parba.
+      Dashboard data prottek deploy er somoy Muse update kore.
+    </div>
+  </div>
+</div>
+
+<script src="assets/tlbg.js"></script>
+</body>
+</html>
