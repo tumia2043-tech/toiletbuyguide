@@ -13,6 +13,34 @@ window.TBG_ASSISTANT = {
   fallback: "This information is not available on ToiletBuyGuide yet. I can only answer from the guides published on this site, so I will not guess. Here are the closest guides we do have:",
   articles: [
     {
+      id: "toilet-runs-at-night",
+      title: "Why Does My Toilet Run After Flushing at Night",
+      category: "Buying Guides",
+      url: "why-does-my-toilet-run-after-flushing-at-night",
+      excerpt: "Night running or ghost flushing is usually a slow tank leak past the flapper, or a fill valve that never shuts off. Dye and waterline tests separate the causes.",
+      keywords: ["toilet runs at night", "ghost flushing", "toilet refills itself", "running toilet causes", "flapper leak", "fill valve wont shut off", "dye test toilet"],
+      facts: [
+        "Ghost flushing: a slow leak drops the tank level, then the fill valve tops it up in a short refill burst.",
+        "Dye test: food coloring in the tank for about 15 minutes; color in the bowl means tank water is leaking past the flapper or flush-valve seal.",
+        "Continuous hiss with water spilling into the overflow tube points to float height or a fill valve that will not shut off.",
+        "EPA WaterSense: a leaking toilet can waste about 200 gallons of water a day."
+      ]
+    },
+    {
+      id: "fix-running-toilet-chain",
+      title: "How to Fix a Running Toilet With a Chain",
+      category: "Buying Guides",
+      url: "how-to-fix-a-running-toilet-with-a-chain",
+      excerpt: "Set about 1/2 inch of chain slack, trim the long tail, straighten the pull, then prove the seal with three flushes and a dye test.",
+      keywords: ["fix running toilet chain", "toilet chain slack", "adjust toilet chain", "chain too tight", "chain too long", "replace toilet chain"],
+      facts: [
+        "Target slack: about 1/2 inch, roughly 1 to 2 links of free movement with the flapper closed.",
+        "A taut chain holds the flapper off its seat; a long tail can trap underneath it and stop the seal.",
+        "Move the clip to the lever-arm hole directly above the flapper so the pull is straight, not sideways.",
+        "Confirm the fix with three test flushes and a 15 to 20 minute dye test."
+      ]
+    },
+    {
       id: "bathroom-accessories-no-drilling",
       title: "Best Bathroom Accessories for Small Bathroom Without Drilling",
       category: "Bathroom Accessories",
@@ -197,6 +225,16 @@ window.TBG_ASSISTANT = {
     }
   ],
   faqs: [
+    {
+      keywords: ["toilet runs at night", "ghost flushing", "toilet flushes itself", "why does my toilet run"],
+      answer: "Night running is usually ghost flushing: water leaks slowly past the flapper or flush-valve seal, the tank level drops, and the fill valve briefly tops it up. A fill valve that will not shut off, a float set too high, or a misplaced refill tube can do the same. Run a 15-minute dye test and watch the overflow tube to separate the causes before replacing parts.",
+      links: ["toilet-runs-at-night", "fix-running-toilet-chain"]
+    },
+    {
+      keywords: ["how to fix running toilet chain", "toilet chain adjustment", "chain slack toilet"],
+      answer: "Set about 1/2 inch of slack (1 to 2 links) with the flapper closed, move the clip to the hole directly above the flapper, and trim any long tail that can trap underneath. Replace a rusty chain with stainless steel. Prove the fix with three flushes and a dye test.",
+      links: ["fix-running-toilet-chain", "toilet-runs-at-night"]
+    },
     {
       keywords: ["bathroom accessories without drilling", "no drill bathroom storage", "renter bathroom storage", "adhesive shower caddy"],
       answer: "Our guide compares 10 no-drill accessories for a small bathroom. Best overall: YASONIC Adhesive Shower Caddy 6 Pack (304 stainless steel, stated 40 lb maximum). For strict leases, the Foukus tension pole, GloTika over-toilet frame and freestanding paper stand touch no wall finish. Command Large Bath Hooks ($9.67 checked 11 Dec 2026) remove cleanly. Adhesive and suction need smooth tile or glass. Prices can change — check Amazon before buying.",
