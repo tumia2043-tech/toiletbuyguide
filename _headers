@@ -15,5 +15,41 @@
 /tlbg.html
   X-Robots-Tag: noindex, nofollow
 
+/best-toilets
+  X-Robots-Tag: noindex, follow
+
+/best-toilets.html
+  X-Robots-Tag: noindex, follow
+
+/bidet-seats
+  X-Robots-Tag: noindex, follow
+
+/bidet-seats.html
+  X-Robots-Tag: noindex, follow
+
+/toilet-seats
+  X-Robots-Tag: noindex, follow
+
+/toilet-seats.html
+  X-Robots-Tag: noindex, follow
+
+/bathroom-accessories
+  X-Robots-Tag: noindex, follow
+
+/bathroom-accessories.html
+  X-Robots-Tag: noindex, follow
+
+/toilet-cleaners
+  X-Robots-Tag: noindex, follow
+
+/toilet-cleaners.html
+  X-Robots-Tag: noindex, follow
+
+/buying-guides
+  X-Robots-Tag: noindex, follow
+
+/buying-guides.html
+  X-Robots-Tag: noindex, follow
+
 /assets/*
   Cache-Control: public, max-age=604800
